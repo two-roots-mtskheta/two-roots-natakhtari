@@ -1,34 +1,32 @@
-# Two Roots Natakhtari | ორი ფესვი ნატახტარი
+# Two Roots Natakhtari
 
-**მცხეთის Two Roots კაფის ფილიალი და მრავალფუნქციური კომერციული კომპლექსი ნატახტარში**  
-**Mtskheta Two Roots Cafe Branch & Multi-Purpose Commercial Complex in Natakhtari**
+**Two Roots Natakhtari** — კაფე, Two Roots Hotel, ზოომაღაზია (მონადირე და მეთევზე) და იჯარით გასაცემი კომერციული ფართი ნატახტარში.  
+ჩვენი Two Roots ობიექტი მცხეთაში **სამთავროს მონასტერთან ახლოს** მდებარეობს.
+
+**Two Roots Natakhtari** — cafe, Two Roots Hotel, Pet & Fishing Shop, and commercial space for rent in Natakhtari.  
+Our Two Roots location in Mtskheta is **near Samtavro Monastery**.
 
 ---
 
-## 📍 პროექტის შესახებ / About the Project
+## 📍 სივრცეები და ლოკაციები / Spaces & Locations
 
-**Two Roots / ორი ფესვი** ნატახტარში აერთიანებს მცხეთის ბრენდის ფილოსოფიასა და მრავალმხრივ კომერციულ სივრცეს ერთ ტერიტორიაზე:
-
-* **Two Roots / ორი ფესვი (კაფე და ეზო / Cafe & Garden):** მცხეთის ფილიალის გაგრძელება — ყავა, გამომცხვარი ნაწარმი, ბაღის სივრცე და თბილი მასპინძლობა.
-* **Two Roots Hotel:** კომფორტული განთავსება მგზავრებისა და სტუმრებისთვის.
-* **ზოომაღაზია / Pet & Fishing Shop:** შინაური ცხოველების საკვები და აქსესუარები, ასევე აღჭურვილობა მონადირეებისა და მეთევზეებისთვის.
-* **ქირავდება / Commercial Space For Rent:** თავისუფალი კომერციული ფართი პარტნიორი ბიზნესის ან სერვისის განსათავსებლად.
+* **Two Roots Natakhtari:** კაფე და ეზოს სივრცე, Two Roots Hotel, ზოომაღაზია (Pet & Fishing) და კომერციული ფართი (For Rent).
+* **Two Roots (მცხეთა):** მდებარეობს მცხეთაში, სამთავროს მონასტერთან ახლოს.
 
 ---
 
 ## 🌐 ბმულები და კონტაქტი / Links & Contact
 
-* **მთავარი გვერდი (მცხეთა):** [two-roots-mtskheta.github.io](https://two-roots-mtskheta.github.io/)
-* **ნატახტარის რეპოზიტორიუმი:** `two-roots-natakhtari`
+* **Two Roots მცხეთა:** [two-roots-mtskheta.github.io](https://two-roots-mtskheta.github.io/)
+* **რეპოზიტორიუმი:** `two-roots-natakhtari`
 * **ელ-ფოსტა / Email:** [tworoots.mtskheta@gmail.com](mailto:tworoots.mtskheta@gmail.com)
-* **მდებარეობა / Location:** ნატახტარი, მცხეთის მუნიციპალიტეტი, საქართველო / Natakhtari, Mtskheta Municipality, Georgia
 
 ---
 
-## 📁 რეპოზიტორიუმის სტრუქტურა / Repository Structure
+## 📁 ფაილები რეპოზიტორიუმში / Repository Files
 
 ```text
 two-roots-natakhtari/
 ├── index.html       # ორენოვანი (KA / EN) ვებგვერდი
-├── 1000034535.jpg   # ობიექტის მთავარი ფოტო
+├── 1000034535.jpg   # ობიექტის ფოტო
 └── README.md        # პროექტის აღწერა
