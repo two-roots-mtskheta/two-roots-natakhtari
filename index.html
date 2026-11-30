@@ -531,6 +531,9 @@
               <a href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ctaMtskheta">
                 Two Roots მცხეთა
               </a>
+              <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ctaIntl">
+                Natakhtari Intl
+              </a>
             </div>
           </div>
         </div>
@@ -651,6 +654,10 @@
               <span class="info-value"><a href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Two Roots მცხეთა (two-roots-mtskheta.github.io)</a></span>
             </li>
             <li>
+              <span class="info-label" data-i18n="labelIntl">ნატახტარის საერთაშორისო გვერდი</span>
+              <span class="info-value"><a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">two-roots-mtskheta.github.io/two-roots-natakhtari-intl</a></span>
+            </li>
+            <li>
               <span class="info-label" data-i18n="labelEmail">ელ-ფოსტა</span>
               <span class="info-value"><a href="mailto:tworoots.mtskheta@gmail.com" style="color: inherit;">tworoots.mtskheta@gmail.com</a></span>
             </li>
@@ -694,6 +701,7 @@
     <div class="container footer-inner">
       <div data-i18n="footerCopy">© Two Roots • მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ • მალე შევხვდებით</div>
       <div class="footer-contacts">
+        <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">Intl Page</a>
         <a
           href="https://wa.me/995599426782"
           target="_blank"
@@ -749,6 +757,7 @@
         ctaWhatsapp: "WhatsApp • +995 599 426 782",
         ctaContact: "დაგვიკავშირდით",
         ctaMtskheta: "Two Roots მცხეთა",
+        ctaIntl: "Natakhtari Intl",
         spacesTitle: "რა იქმნება განახლებულ ტერიტორიაზე",
         spacesSub: "მცხეთის Two Roots კაფის გამოცდილება ნატახტარში ერთიანდება ეზოს სასტუმროსთან, ცხოველების მაღაზიასთან და გასაქირავებელ კომერციულ სივრცესთან.",
         tagCafe: "კაფე • ფილიალი",
@@ -784,6 +793,7 @@
         labelWhatsapp: "WhatsApp",
         waChatLabel: "(მიწერა WhatsApp-ში)",
         labelMain: "მცხეთის ობიექტი",
+        labelIntl: "ნატახტარის საერთაშორისო გვერდი",
         labelEmail: "ელ-ფოსტა",
         formEyebrow: "კავშირი",
         formTitle: "მოგვწერეთ წინადადება ან შეტყობინება",
@@ -816,6 +826,7 @@
         ctaWhatsapp: "WhatsApp • +995 599 426 782",
         ctaContact: "Get in Touch",
         ctaMtskheta: "Two Roots Mtskheta",
+        ctaIntl: "Natakhtari Intl",
         spacesTitle: "What Is Taking Shape on Site",
         spacesSub: "Bringing the Two Roots cafe experience from Mtskheta to Natakhtari alongside a 6-room courtyard hotel, a pet shop, and a commercial shop for rent.",
         tagCafe: "CAFE • BRANCH",
@@ -851,6 +862,7 @@
         labelWhatsapp: "WhatsApp",
         waChatLabel: "(Chat on WhatsApp)",
         labelMain: "Mtskheta Location",
+        labelIntl: "Natakhtari International Page",
         labelEmail: "Email",
         formEyebrow: "CONTACT",
         formTitle: "Send a Proposal or Message",
@@ -894,6 +906,7 @@
       document.getElementById("nameInput").placeholder = translations[lang].namePh;
       document.getElementById("emailInput").placeholder = translations[lang].emailPh;
       document.getElementById("messageInput").placeholder = translations[lang].msgPh;
+      formStatus.textContent = "";
     }
 
     langButtons.forEach((btn) => {
@@ -901,12 +914,11 @@
     });
 
     function getFormValues() {
-      return {
-        name: document.getElementById("nameInput").value.trim(),
-        email: document.getElementById("emailInput").value.trim(),
-        topic: document.getElementById("topicInput").value,
-        message: document.getElementById("messageInput").value.trim()
-      };
+      const name = document.getElementById("nameInput").value.trim();
+      const email = document.getElementById("emailInput").value.trim();
+      const topic = document.getElementById("topicInput").value;
+      const message = document.getElementById("messageInput").value.trim();
+      return { name, email, topic, message };
     }
 
     document.getElementById("sendWhatsappBtn").addEventListener("click", () => {
@@ -916,29 +928,31 @@
         return;
       }
 
-      const lines = [
-        `Two Roots Natakhtari — ${topic}`,
-        `Name: ${name}`
-      ];
-      if (email) {
-        lines.push(`Email: ${email}`);
-      }
-      lines.push("", message);
+      const text = [
+        "Two Roots — Natakhtari Inquiry",
+        `Name: ${name}`,
+        email ? `Email: ${email}` : null,
+        `Topic: ${topic}`,
+        `Message: ${message}`
+      ].filter(Boolean).join("\n");
 
-      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
-      window.open(waUrl, "_blank", "noopener,noreferrer");
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
       formStatus.textContent = translations[currentLang].waOpened;
     });
 
     document.getElementById("inquiryForm").addEventListener("submit", (e) => {
       e.preventDefault();
       const { name, email, topic, message } = getFormValues();
+      if (!name || !message) {
+        formStatus.textContent = translations[currentLang].fillRequired;
+        return;
+      }
 
       const subject = encodeURIComponent(`Two Roots Natakhtari — ${topic}`);
       const body = encodeURIComponent(
-        `Name: ${name}\nEmail: ${email || "-"}\nTopic: ${topic}\n\n${message}`
+        `Name: ${name}\nEmail: ${email || "Not provided"}\nTopic: ${topic}\n\nMessage:\n${message}`
       );
-
       window.location.href = `mailto:tworoots.mtskheta@gmail.com?subject=${subject}&body=${body}`;
       formStatus.textContent = translations[currentLang].mailOpened;
     });
