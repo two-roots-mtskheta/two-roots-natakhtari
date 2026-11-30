@@ -1,10 +1,10 @@
-# Two Roots — Natakhtari
+# Two Roots — მცხეთა, ნატახტარი
 
-ნატახტარში ამ ტერიტორიას **Two Roots** ჰქვია. აქ განთავსებულია კაფე **Two Roots** (მცხეთის Two Roots კაფის ფილიალი), შიგნით ეზოში **6-ნომრიანი სასტუმრო**, **ცხოველების მაღაზია** და **ერთი გასაქირავებელი მაღაზია**.  
-ჩვენი Two Roots ობიექტი მცხეთაში **სამთავროს მონასტერთან ახლოს** მდებარეობს.
+**Two Roots** კომერციული ტერიტორია მდებარეობს **მცხეთაში, ნატახტარში — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ**.  
+ტერიტორიაზე განთავსებულია კაფე **Two Roots** (მცხეთის Two Roots კაფის ფილიალი), შიგნით ეზოში **6-ნომრიანი სასტუმრო**, **ცხოველების მაღაზია** და **ერთი გასაქირავებელი მაღაზია**.
 
-In Natakhtari, this property is called **Two Roots**. It features **Cafe Two Roots** (a branch of the Two Roots cafe in Mtskheta), a **6-room hotel inside the courtyard**, a **pet shop**, and **one shop for rent**.  
-Our Two Roots location in Mtskheta is **near Samtavro Monastery**.
+The **Two Roots** commercial property is located in **Mtskheta, Natakhtari — opposite the Lukoil gas station**.  
+On-site are **Cafe Two Roots** (a branch of the Two Roots cafe in Mtskheta), a **6-room hotel inside the courtyard**, a **pet shop**, and **one shop for rent**.
 
 ---
 
@@ -17,11 +17,12 @@ Our Two Roots location in Mtskheta is **near Samtavro Monastery**.
 
 ---
 
-## 🌐 ბმულები და კონტაქტი / Links & Contact
+## 🌐 მდებარეობა და კონტაქტი / Location & Contact
 
+* **მისამართი / Location:** მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ
 * **Two Roots მცხეთა:** [two-roots-mtskheta.github.io](https://two-roots-mtskheta.github.io/)
 * **ელ-ფოსტა / Email:** [tworoots.mtskheta@gmail.com](mailto:tworoots.mtskheta@gmail.com)
 
 ---
 
-© Two Roots • ნატახტარი • მცხეთა (სამთავროს მონასტერთან ახლოს)
+© Two Roots • მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ
