@@ -16,6 +16,7 @@
       --muted: #5c5f58;
       --accent: #2f5233;
       --accent-2: #9c5a2b;
+      --whatsapp: #1d7a46;
       --border: rgba(28, 29, 26, 0.12);
       --radius: 18px;
       --shadow: 0 14px 36px rgba(24, 26, 20, 0.08);
@@ -228,7 +229,7 @@
       border-radius: 12px;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: transform 0.15s ease, background 0.2s ease;
+      transition: transform 0.15s ease, background 0.2s ease, opacity 0.2s ease;
     }
 
     .btn:hover {
@@ -240,10 +241,29 @@
       color: #fff;
     }
 
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #fff;
+    }
+
+    .btn-whatsapp:hover {
+      opacity: 0.94;
+    }
+
     .btn-secondary {
       background: var(--surface-soft);
       color: var(--ink);
       border-color: var(--border);
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .form-actions .btn {
+      flex: 1 1 200px;
     }
 
     /* Sections */
@@ -358,6 +378,19 @@
       font-size: 0.98rem;
     }
 
+    .inline-wa-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--whatsapp);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .inline-wa-link:hover {
+      text-decoration: underline;
+    }
+
     .form-grid {
       display: grid;
       gap: 14px;
@@ -401,6 +434,13 @@
       justify-content: space-between;
       align-items: center;
       gap: 14px;
+    }
+
+    .footer-contacts {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
     }
 
     @media (max-width: 980px) {
@@ -475,6 +515,18 @@
             </div>
 
             <div class="hero-actions">
+              <a
+                href="https://wa.me/995599426782?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%2C%20Two%20Roots%20%E1%83%9C%E1%83%90%E1%83%A2%E1%83%90%E1%83%AE%E1%83%A2%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%20%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%91%20%E1%83%92%E1%83%A1%E1%83%A3%E1%83%A0%E1%83%97%20%E1%83%93%E1%83%90%E1%83%99%E1%83%90%E1%83%95%E1%83%A8%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%90."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+                aria-label="WhatsApp +995 599 426 782"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.78 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43ZM12.08 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.89-9.86 9.89Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+                </svg>
+                <span data-i18n="ctaWhatsapp">WhatsApp • +995 599 426 782</span>
+              </a>
               <a href="#contact" class="btn btn-primary" data-i18n="ctaContact">დაგვიკავშირდით</a>
               <a href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ctaMtskheta">
                 Two Roots მცხეთა
@@ -582,6 +634,19 @@
               <span class="info-value" data-i18n="valAddress">მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ</span>
             </li>
             <li>
+              <span class="info-label" data-i18n="labelWhatsapp">WhatsApp</span>
+              <span class="info-value">
+                <a
+                  href="https://wa.me/995599426782"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-wa-link"
+                >
+                  +995 599 426 782 <span data-i18n="waChatLabel">(მიწერა WhatsApp-ში)</span>
+                </a>
+              </span>
+            </li>
+            <li>
               <span class="info-label" data-i18n="labelMain">მცხეთის ობიექტი</span>
               <span class="info-value"><a href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Two Roots მცხეთა (two-roots-mtskheta.github.io)</a></span>
             </li>
@@ -596,12 +661,12 @@
           <span class="eyebrow" data-i18n="formEyebrow">კავშირი</span>
           <h2 data-i18n="formTitle">მოგვწერეთ წინადადება ან შეტყობინება</h2>
           <p class="hero-desc" data-i18n="formSub">
-            თანამშრომლობის, პარტნიორობის, ინვესტიციის ან გასაქირავებელი მაღაზიის შესახებ მოგვწერეთ პირდაპირ ელ-ფოსტაზე.
+            თანამშრომლობის, პარტნიორობის, ინვესტიციის ან გასაქირავებელი მაღაზიის შესახებ მოგვწერეთ WhatsApp-ზე (+995 599 426 782) ან ელ-ფოსტაზე.
           </p>
 
           <form class="form-grid" id="inquiryForm">
             <input type="text" id="nameInput" required placeholder="თქვენი სახელი / Your Name" />
-            <input type="email" id="emailInput" required placeholder="თქვენი იმეილი / Your Email" />
+            <input type="email" id="emailInput" placeholder="თქვენი იმეილი / Your Email" />
             <select id="topicInput">
               <option value="Collaboration / თანამშრომლობა" data-i18n="optCollab">თანამშრომლობა</option>
               <option value="Partnership / პარტნიორობა" data-i18n="optPartner">პარტნიორობა</option>
@@ -610,7 +675,14 @@
               <option value="Cafe & Hotel / კაფე და სასტუმრო" data-i18n="optCafeHotel">კაფე Two Roots / 6-ნომრიანი სასტუმრო</option>
             </select>
             <textarea id="messageInput" required placeholder="შეტყობინება / Message"></textarea>
-            <button type="submit" class="btn btn-primary" data-i18n="btnSend">იმეილის გაგზავნა</button>
+            <div class="form-actions">
+              <button type="button" id="sendWhatsappBtn" class="btn btn-whatsapp" data-i18n="btnWhatsapp">
+                WhatsApp-ით გაგზავნა
+              </button>
+              <button type="submit" class="btn btn-primary" data-i18n="btnSend">
+                იმეილის გაგზავნა
+              </button>
+            </div>
             <div class="form-status" id="formStatus"></div>
           </form>
         </div>
@@ -621,13 +693,23 @@
   <footer>
     <div class="container footer-inner">
       <div data-i18n="footerCopy">© Two Roots • მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ • მალე შევხვდებით</div>
-      <div>
+      <div class="footer-contacts">
+        <a
+          href="https://wa.me/995599426782"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-wa-link"
+        >
+          WhatsApp: +995 599 426 782
+        </a>
         <a href="mailto:tworoots.mtskheta@gmail.com" style="color: inherit; text-decoration: none;">tworoots.mtskheta@gmail.com</a>
       </div>
     </div>
   </footer>
 
   <script>
+    const WHATSAPP_NUMBER = "995599426782";
+
     const heroPhoto = document.getElementById("heroPhoto");
     const imgFallbackNote = document.getElementById("imgFallbackNote");
     const photoCandidates = [
@@ -664,6 +746,7 @@
         eyebrow: "TWO ROOTS • მცხეთა, ნატახტარი",
         heroTitle: "Two Roots — განახლებისა და რეკონსტრუქციის ეტაპზე",
         heroDesc: "კომერციული ტერიტორია მდებარეობს მცხეთაში, ნატახტარში — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ. ამ ეტაპზე მიმდინარეობს ობიექტის განახლება და რეკონსტრუქცია. მალე შევხვდებით განახლებულ გარემოში — და ღია ვართ თანამშრომლობისთვის, პარტნიორობისა და ინვესტორებისთვის.",
+        ctaWhatsapp: "WhatsApp • +995 599 426 782",
         ctaContact: "დაგვიკავშირდით",
         ctaMtskheta: "Two Roots მცხეთა",
         spacesTitle: "რა იქმნება განახლებულ ტერიტორიაზე",
@@ -698,22 +781,27 @@
         valStatus: "განახლება / რეკონსტრუქცია — მალე გახსნა განახლებულ გარემოში",
         labelAddress: "მდებარეობა",
         valAddress: "მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ",
+        labelWhatsapp: "WhatsApp",
+        waChatLabel: "(მიწერა WhatsApp-ში)",
         labelMain: "მცხეთის ობიექტი",
         labelEmail: "ელ-ფოსტა",
         formEyebrow: "კავშირი",
         formTitle: "მოგვწერეთ წინადადება ან შეტყობინება",
-        formSub: "თანამშრომლობის, პარტნიორობის, ინვესტიციის ან გასაქირავებელი მაღაზიის შესახებ მოგვწერეთ პირდაპირ ელ-ფოსტაზე.",
+        formSub: "თანამშრომლობის, პარტნიორობის, ინვესტიციის ან გასაქირავებელი მაღაზიის შესახებ მოგვწერეთ WhatsApp-ზე (+995 599 426 782) ან ელ-ფოსტაზე.",
         optCollab: "თანამშრომლობა",
         optPartner: "პარტნიორობა",
         optInvest: "ინვესტორები / ინვესტიცია",
         optRent: "გასაქირავებელი მაღაზია",
         optCafeHotel: "კაფე Two Roots / 6-ნომრიანი სასტუმრო",
+        btnWhatsapp: "WhatsApp-ით გაგზავნა",
         btnSend: "იმეილის გაგზავნა",
         footerCopy: "© Two Roots • მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ • მალე შევხვდებით",
         namePh: "თქვენი სახელი",
-        emailPh: "თქვენი ელ-ფოსტა",
+        emailPh: "თქვენი ელ-ფოსტა (არასავალდებულო WhatsApp-ისთვის)",
         msgPh: "დაწერეთ თქვენი შეტყობინება ან წინადადება...",
-        mailOpened: "იხსნება თქვენი საფოსტო პროგრამა მისამართზე: tworoots.mtskheta@gmail.com"
+        mailOpened: "იხსნება თქვენი საფოსტო პროგრამა მისამართზე: tworoots.mtskheta@gmail.com",
+        waOpened: "იხსნება WhatsApp ნომერზე: +995 599 426 782",
+        fillRequired: "გთხოვთ შეავსოთ სახელი და შეტყობინების ველი."
       },
       en: {
         brandTitle: "Two Roots",
@@ -725,6 +813,7 @@
         eyebrow: "TWO ROOTS • MTSKHETA, NATAKHTARI",
         heroTitle: "Two Roots — Currently Under Renovation & Reconstruction",
         heroDesc: "Located in Mtskheta, Natakhtari — directly opposite the Lukoil gas station. The property is currently undergoing renovation and reconstruction. We will meet soon in a refreshed space — and we are open to collaboration, partnerships, and investors.",
+        ctaWhatsapp: "WhatsApp • +995 599 426 782",
         ctaContact: "Get in Touch",
         ctaMtskheta: "Two Roots Mtskheta",
         spacesTitle: "What Is Taking Shape on Site",
@@ -759,27 +848,33 @@
         valStatus: "Under Renovation / Reconstruction — Opening Soon in a Refreshed Space",
         labelAddress: "Location",
         valAddress: "Mtskheta, Natakhtari — Opposite Lukoil Gas Station",
+        labelWhatsapp: "WhatsApp",
+        waChatLabel: "(Chat on WhatsApp)",
         labelMain: "Mtskheta Location",
         labelEmail: "Email",
         formEyebrow: "CONTACT",
         formTitle: "Send a Proposal or Message",
-        formSub: "Reach out by email regarding collaboration, partnership, investment, or the shop for rent.",
+        formSub: "Reach out on WhatsApp (+995 599 426 782) or by email regarding collaboration, partnership, investment, or the shop for rent.",
         optCollab: "Collaboration",
         optPartner: "Partnership",
         optInvest: "Investors / Investment",
         optRent: "Shop For Rent",
         optCafeHotel: "Cafe Two Roots / 6-Room Hotel",
+        btnWhatsapp: "Send via WhatsApp",
         btnSend: "Compose Email",
         footerCopy: "© Two Roots • Mtskheta, Natakhtari — Opposite Lukoil Gas Station • See You Soon",
         namePh: "Your Name",
-        emailPh: "Your Email",
+        emailPh: "Your Email (optional for WhatsApp)",
         msgPh: "Write your message or proposal...",
-        mailOpened: "Opening your email client for tworoots.mtskheta@gmail.com"
+        mailOpened: "Opening your email client for tworoots.mtskheta@gmail.com",
+        waOpened: "Opening WhatsApp for +995 599 426 782",
+        fillRequired: "Please enter your name and message."
       }
     };
 
     let currentLang = "ka";
     const langButtons = document.querySelectorAll(".lang-btn");
+    const formStatus = document.getElementById("formStatus");
 
     function applyLanguage(lang) {
       currentLang = lang;
@@ -805,20 +900,47 @@
       btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
     });
 
+    function getFormValues() {
+      return {
+        name: document.getElementById("nameInput").value.trim(),
+        email: document.getElementById("emailInput").value.trim(),
+        topic: document.getElementById("topicInput").value,
+        message: document.getElementById("messageInput").value.trim()
+      };
+    }
+
+    document.getElementById("sendWhatsappBtn").addEventListener("click", () => {
+      const { name, email, topic, message } = getFormValues();
+      if (!name || !message) {
+        formStatus.textContent = translations[currentLang].fillRequired;
+        return;
+      }
+
+      const lines = [
+        `Two Roots Natakhtari — ${topic}`,
+        `Name: ${name}`
+      ];
+      if (email) {
+        lines.push(`Email: ${email}`);
+      }
+      lines.push("", message);
+
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+      window.open(waUrl, "_blank", "noopener,noreferrer");
+      formStatus.textContent = translations[currentLang].waOpened;
+    });
+
     document.getElementById("inquiryForm").addEventListener("submit", (e) => {
       e.preventDefault();
-      const name = document.getElementById("nameInput").value.trim();
-      const email = document.getElementById("emailInput").value.trim();
-      const topic = document.getElementById("topicInput").value;
-      const message = document.getElementById("messageInput").value.trim();
+      const { name, email, topic, message } = getFormValues();
 
       const subject = encodeURIComponent(`Two Roots Natakhtari — ${topic}`);
       const body = encodeURIComponent(
-        `Name: ${name}\nEmail: ${email}\nTopic: ${topic}\n\n${message}`
+        `Name: ${name}\nEmail: ${email || "-"}\nTopic: ${topic}\n\n${message}`
       );
 
       window.location.href = `mailto:tworoots.mtskheta@gmail.com?subject=${subject}&body=${body}`;
-      document.getElementById("formStatus").textContent = translations[currentLang].mailOpened;
+      formStatus.textContent = translations[currentLang].mailOpened;
     });
 
     applyLanguage("ka");
