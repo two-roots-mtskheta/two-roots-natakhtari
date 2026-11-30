@@ -1,32 +1,27 @@
-# Two Roots Natakhtari
+# Two Roots — Natakhtari
 
-**Two Roots Natakhtari** — კაფე, Two Roots Hotel, ზოომაღაზია (მონადირე და მეთევზე) და იჯარით გასაცემი კომერციული ფართი ნატახტარში.  
+ნატახტარში ამ ტერიტორიას **Two Roots** ჰქვია. აქ განთავსებულია კაფე **Two Roots** (მცხეთის Two Roots კაფის ფილიალი), შიგნით ეზოში **6-ნომრიანი სასტუმრო**, **ცხოველების მაღაზია** და **ერთი გასაქირავებელი მაღაზია**.  
 ჩვენი Two Roots ობიექტი მცხეთაში **სამთავროს მონასტერთან ახლოს** მდებარეობს.
 
-**Two Roots Natakhtari** — cafe, Two Roots Hotel, Pet & Fishing Shop, and commercial space for rent in Natakhtari.  
+In Natakhtari, this property is called **Two Roots**. It features **Cafe Two Roots** (a branch of the Two Roots cafe in Mtskheta), a **6-room hotel inside the courtyard**, a **pet shop**, and **one shop for rent**.  
 Our Two Roots location in Mtskheta is **near Samtavro Monastery**.
 
 ---
 
-## 📍 სივრცეები და ლოკაციები / Spaces & Locations
+## 📍 განთავსებული ობიექტები / On-Site Spaces
 
-* **Two Roots Natakhtari:** კაფე და ეზოს სივრცე, Two Roots Hotel, ზოომაღაზია (Pet & Fishing) და კომერციული ფართი (For Rent).
-* **Two Roots (მცხეთა):** მდებარეობს მცხეთაში, სამთავროს მონასტერთან ახლოს.
+* **კაფე Two Roots:** მცხეთის Two Roots კაფის ფილიალი ნატახტარში
+* **6-ნომრიანი სასტუმრო:** განთავსებულია შიგნით ეზოში
+* **ცხოველების მაღაზია:** ცხოველების მაღაზია ტერიტორიაზე
+* **გასაქირავებელი მაღაზია:** ერთი გასაქირავებელი მაღაზია
 
 ---
 
 ## 🌐 ბმულები და კონტაქტი / Links & Contact
 
 * **Two Roots მცხეთა:** [two-roots-mtskheta.github.io](https://two-roots-mtskheta.github.io/)
-* **რეპოზიტორიუმი:** `two-roots-natakhtari`
 * **ელ-ფოსტა / Email:** [tworoots.mtskheta@gmail.com](mailto:tworoots.mtskheta@gmail.com)
 
 ---
 
-## 📁 ფაილები რეპოზიტორიუმში / Repository Files
-
-```text
-two-roots-natakhtari/
-├── index.html       # ორენოვანი (KA / EN) ვებგვერდი
-├── 1000034535.jpg   # ობიექტის ფოტო
-└── README.md        # პროექტის აღწერა
+© Two Roots • ნატახტარი • მცხეთა (სამთავროს მონასტერთან ახლოს)
