@@ -140,9 +140,13 @@
 
     .hero-media {
       position: relative;
+      min-height: 280px;
       max-height: 520px;
       overflow: hidden;
       background: #222;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .hero-media img {
@@ -163,6 +167,15 @@
       border-radius: 999px;
       font-size: 0.82rem;
       backdrop-filter: blur(6px);
+    }
+
+    .img-fallback-note {
+      display: none;
+      color: #fff;
+      text-align: center;
+      padding: 28px 20px;
+      max-width: 540px;
+      font-size: 0.92rem;
     }
 
     .hero-content {
@@ -412,8 +425,8 @@
   <header>
     <div class="container nav-wrap">
       <a href="#" class="brand">
-        <span class="brand-title" data-i18n="brandTitle">TWO ROOTS • ნატახტარი</span>
-        <span class="brand-sub" data-i18n="brandSub">მცხეთის ფილიალი / Mtskheta Branch</span>
+        <span class="brand-title" data-i18n="brandTitle">Two Roots Natakhtari</span>
+        <span class="brand-sub" data-i18n="brandSub">მცხეთა (სამთავროს მონასტერთან) • ნატახტარი</span>
       </a>
 
       <nav>
@@ -434,24 +447,32 @@
       <div class="container">
         <div class="hero-card">
           <div class="hero-media">
-            <img src="1000034535.jpg" alt="Two Roots Natakhtari Commercial Complex">
-            <div class="hero-badge" data-i18n="heroBadge">ნატახტარი • მცხეთის მუნიციპალიტეტი</div>
+            <img
+              id="heroPhoto"
+              src="1000034535.jpg"
+              alt="Two Roots Natakhtari"
+            />
+            <div class="img-fallback-note" id="imgFallbackNote">
+              ფოტო ვერ ჩაიტვირთა. ატვირთეთ სურათი რეპოზიტორიუმის მთავარ დირექტორიაში სახელით <strong>1000034535.jpg</strong> (ან შეამოწმეთ ფაილის ზუსტი სახელი).
+            </div>
+            <div class="hero-badge" data-i18n="heroBadge">Two Roots Natakhtari • მცხეთის მუნიციპალიტეტი</div>
           </div>
 
           <div class="hero-content">
             <div>
-              <span class="eyebrow" data-i18n="eyebrow">ახალი ფილიალი / NEW BRANCH</span>
-              <h1 data-i18n="heroTitle">Two Roots კაფის ფილიალი და მრავალფუნქციური კომპლექსი ნატახტარში</h1>
+              <span class="eyebrow" data-i18n="eyebrow">TWO ROOTS • NATAKHTARI</span>
+              <h1 data-i18n="heroTitle">Two Roots Natakhtari</h1>
               <p class="hero-desc" data-i18n="heroDesc">
-                მცხეთის Two Roots-ის გაგრძელება ნატახტარში — მყუდრო კაფე და ეზო, Two Roots Hotel,
-                ზოომაღაზია მონადირეთა და მეთევზეთა განყოფილებით და იჯარით გასაცემი კომერციული ფართი.
+                ჩვენი Two Roots ობიექტი მცხეთაში, სამთავროს მონასტერთან ახლოს მდებარეობს, ხოლო ნატახტარში
+                წარმოგიდგენთ Two Roots Natakhtari-ს სივრცეს — კაფეს, Two Roots Hotel-ს, ზოომაღაზიას
+                (მონადირე და მეთევზე) და იჯარით გასაცემ კომერციულ ფართს.
               </p>
             </div>
 
             <div class="hero-actions">
               <a href="#contact" class="btn btn-primary" data-i18n="ctaContact">დაგვიკავშირდით</a>
               <a href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="ctaMtskheta">
-                მცხეთის გვერდი
+                Two Roots მცხეთა
               </a>
             </div>
           </div>
@@ -462,8 +483,8 @@
     <section id="spaces">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="spacesTitle">ობიექტის ზონები</h2>
-          <p data-i18n="spacesSub">ერთიან კომერციულ ტერიტორიაზე თავმოყრილი მიმართულებები ადგილობრივი სტუმრებისა და მგზავრებისთვის.</p>
+          <h2 data-i18n="spacesTitle">Two Roots Natakhtari — სივრცეები</h2>
+          <p data-i18n="spacesSub">ერთ ტერიტორიაზე თავმოყრილი ზონები ადგილობრივი სტუმრებისა და მგზავრებისთვის.</p>
         </div>
 
         <div class="grid-4">
@@ -471,7 +492,7 @@
             <div>
               <span class="tag" data-i18n="tagCafe">კაფე და ეზო</span>
               <h3 data-i18n="cafeTitle">Two Roots / ორი ფესვი</h3>
-              <p data-i18n="cafeDesc">მცხეთის ფილიალის სული და გემო ნატახტარში — ყავა, გამომცხვარი ნაწარმი, ბაღის სივრცე და თბილი მასპინძლობა.</p>
+              <p data-i18n="cafeDesc">მცხეთის (სამთავროს მონასტერთან ახლოს მდებარე) Two Roots-ის ხაზის გაგრძელება Two Roots Natakhtari-ში — ყავა, ეზო და მყუდრო გარემო.</p>
             </div>
           </article>
 
@@ -479,7 +500,7 @@
             <div>
               <span class="tag" data-i18n="tagHotel">განთავსება</span>
               <h3 data-i18n="hotelTitle">Two Roots Hotel</h3>
-              <p data-i18n="hotelDesc">კომფორტული სასტუმრო სივრცე მგზავრებისა და სტუმრებისთვის მოსახერხებელ ლოკაციაზე.</p>
+              <p data-i18n="hotelDesc">კომფორტული განთავსება მგზავრებისა და სტუმრებისთვის მოსახერხებელ ლოკაციაზე.</p>
             </div>
           </article>
 
@@ -505,25 +526,25 @@
     <section id="about">
       <div class="container split">
         <div class="panel">
-          <span class="eyebrow" data-i18n="aboutEyebrow">პროექტის შესახებ</span>
-          <h2 data-i18n="aboutTitle">მცხეთიდან ნატახტარში</h2>
+          <span class="eyebrow" data-i18n="aboutEyebrow">ლოკაციები</span>
+          <h2 data-i18n="aboutTitle">მცხეთა და Two Roots Natakhtari</h2>
           <p class="hero-desc" data-i18n="aboutText">
-            Two Roots მცხეთაში უკვე ჩამოყალიბებული ბრენდია. ნატახტარის ობიექტი აერთიანებს კაფეს ახალ ფილიალს
-            და დამატებით კომერციულ მიმართულებებს, რაც ადგილს მრავალმხრივ და მიმზიდველს ხდის.
+            Two Roots ობიექტი მცხეთაში სამთავროს მონასტერთან ახლოს მდებარეობს, ხოლო Two Roots Natakhtari
+            ახალ სივრცეს სთავაზობს სტუმრებს კაფის, სასტუმროს, ზოომაღაზიისა და საიჯარო ფართის სახით.
           </p>
 
           <ul class="info-list">
             <li>
-              <span class="info-label" data-i18n="labelLocation">მდებარეობა</span>
-              <span class="info-value" data-i18n="valLocation">ნატახტარი, მცხეთის მუნიციპალიტეტი, საქართველო</span>
+              <span class="info-label" data-i18n="labelNatakhtari">ნატახტარი</span>
+              <span class="info-value" data-i18n="valNatakhtari">Two Roots Natakhtari, მცხეთის მუნიციპალიტეტი</span>
+            </li>
+            <li>
+              <span class="info-label" data-i18n="labelMtskheta">მცხეთა</span>
+              <span class="info-value" data-i18n="valMtskheta">Two Roots — სამთავროს მონასტერთან ახლოს</span>
             </li>
             <li>
               <span class="info-label" data-i18n="labelEmail">ელ-ფოსტა</span>
               <span class="info-value"><a href="mailto:tworoots.mtskheta@gmail.com" style="color: inherit;">tworoots.mtskheta@gmail.com</a></span>
-            </li>
-            <li>
-              <span class="info-label" data-i18n="labelMain">მთავარი გვერდი</span>
-              <span class="info-value"><a href="https://two-roots-mtskheta.github.io/" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">two-roots-mtskheta.github.io</a></span>
             </li>
           </ul>
         </div>
@@ -532,17 +553,17 @@
           <span class="eyebrow" data-i18n="formEyebrow">კავშირი და იჯარა</span>
           <h2 data-i18n="formTitle">მოგვწერეთ შეტყობინება</h2>
           <p class="hero-desc" data-i18n="formSub">
-            დაინტერესებული ხართ ფართის იჯარით, თანამშრომლობით ან ჯავშნით? შეავსეთ ფორმა და გამოგზავნეთ იმეილზე.
+            ფართის იჯარის, თანამშრომლობის ან ჯავშნის შესახებ მოგვწერეთ პირდაპირ ელ-ფოსტაზე.
           </p>
 
           <form class="form-grid" id="inquiryForm">
             <input type="text" id="nameInput" required placeholder="თქვენი სახელი / Your Name" />
             <input type="email" id="emailInput" required placeholder="თქვენი იმეილი / Your Email" />
             <select id="topicInput">
-              <option value="Cafe / კაფე" data-i18n="optCafe">Two Roots კაფე / ფილიალი</option>
-              <option value="Hotel / სასტუმრო" data-i18n="optHotel">Two Roots Hotel</option>
-              <option value="Pet & Fishing / ზოომაღაზია" data-i18n="optShop">ზოომაღაზია / Pet & Fishing</option>
-              <option value="For Rent / იჯარა" data-i18n="optRent">ფართის ქირავნობა / For Rent</option>
+              <option value="Two Roots Natakhtari Cafe" data-i18n="optCafe">Two Roots Natakhtari — კაფე</option>
+              <option value="Two Roots Hotel" data-i18n="optHotel">Two Roots Hotel</option>
+              <option value="Pet & Fishing Shop" data-i18n="optShop">ზოომაღაზია / Pet & Fishing</option>
+              <option value="For Rent" data-i18n="optRent">ფართის ქირავნობა / For Rent</option>
             </select>
             <textarea id="messageInput" required placeholder="შეტყობინება / Message"></textarea>
             <button type="submit" class="btn btn-primary" data-i18n="btnSend">იმეილის გაგზავნა</button>
@@ -555,7 +576,7 @@
 
   <footer>
     <div class="container footer-inner">
-      <div data-i18n="footerCopy">© Two Roots Natakhtari • მცხეთის Two Roots კაფის ფილიალი</div>
+      <div data-i18n="footerCopy">© Two Roots Natakhtari • მცხეთა (სამთავროს მონასტერთან ახლოს)</div>
       <div>
         <a href="mailto:tworoots.mtskheta@gmail.com" style="color: inherit; text-decoration: none;">tworoots.mtskheta@gmail.com</a>
       </div>
@@ -563,96 +584,124 @@
   </footer>
 
   <script>
+    // Photo fallback chain for GitHub Pages / local files
+    const heroPhoto = document.getElementById("heroPhoto");
+    const imgFallbackNote = document.getElementById("imgFallbackNote");
+    const photoCandidates = [
+      "1000034535.jpg",
+      "1000034535.jpeg",
+      "1000034535.JPG",
+      "Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg"
+    ];
+    let candidateIdx = 0;
+
+    heroPhoto.addEventListener("load", () => {
+      heroPhoto.style.display = "block";
+      imgFallbackNote.style.display = "none";
+    });
+
+    heroPhoto.addEventListener("error", () => {
+      candidateIdx += 1;
+      if (candidateIdx < photoCandidates.length) {
+        heroPhoto.src = photoCandidates[candidateIdx];
+      } else {
+        heroPhoto.style.display = "none";
+        imgFallbackNote.style.display = "block";
+      }
+    });
+
     const translations = {
       ka: {
-        brandTitle: "TWO ROOTS • ნატახტარი",
-        brandSub: "მცხეთის ფილიალი / Mtskheta Branch",
+        brandTitle: "Two Roots Natakhtari",
+        brandSub: "მცხეთა (სამთავროს მონასტერთან) • ნატახტარი",
         navSpaces: "სივრცეები",
         navAbout: "კონცეფცია",
         navContact: "კონტაქტი",
-        heroBadge: "ნატახტარი • მცხეთის მუნიციპალიტეტი",
-        eyebrow: "ახალი ფილიალი / NEW BRANCH",
-        heroTitle: "Two Roots კაფის ფილიალი და მრავალფუნქციური კომპლექსი ნატახტარში",
-        heroDesc: "მცხეთის Two Roots-ის გაგრძელება ნატახტარში — მყუდრო კაფე და ეზო, Two Roots Hotel, ზოომაღაზია მონადირეთა და მეთევზეთა განყოფილებით და იჯარით გასაცემი კომერციული ფართი.",
+        heroBadge: "Two Roots Natakhtari • მცხეთის მუნიციპალიტეტი",
+        eyebrow: "TWO ROOTS • NATAKHTARI",
+        heroTitle: "Two Roots Natakhtari",
+        heroDesc: "ჩვენი Two Roots ობიექტი მცხეთაში, სამთავროს მონასტერთან ახლოს მდებარეობს, ხოლო ნატახტარში წარმოგიდგენთ Two Roots Natakhtari-ს სივრცეს — კაფეს, Two Roots Hotel-ს, ზოომაღაზიას (მონადირე და მეთევზე) და იჯარით გასაცემ კომერციულ ფართს.",
         ctaContact: "დაგვიკავშირდით",
-        ctaMtskheta: "მცხეთის გვერდი",
-        spacesTitle: "ობიექტის ზონები",
-        spacesSub: "ერთიან კომერციულ ტერიტორიაზე თავმოყრილი მიმართულებები ადგილობრივი სტუმრებისა და მგზავრებისთვის.",
+        ctaMtskheta: "Two Roots მცხეთა",
+        spacesTitle: "Two Roots Natakhtari — სივრცეები",
+        spacesSub: "ერთ ტერიტორიაზე თავმოყრილი ზონები ადგილობრივი სტუმრებისა და მგზავრებისთვის.",
         tagCafe: "კაფე და ეზო",
         cafeTitle: "Two Roots / ორი ფესვი",
-        cafeDesc: "მცხეთის ფილიალის სული და გემო ნატახტარში — ყავა, გამომცხვარი ნაწარმი, ბაღის სივრცე და თბილი მასპინძლობა.",
+        cafeDesc: "მცხეთის (სამთავროს მონასტერთან ახლოს მდებარე) Two Roots-ის ხაზის გაგრძელება Two Roots Natakhtari-ში — ყავა, ეზო და მყუდრო გარემო.",
         tagHotel: "განთავსება",
         hotelTitle: "Two Roots Hotel",
-        hotelDesc: "კომფორტული სასტუმრო სივრცე მგზავრებისა და სტუმრებისთვის მოსახერხებელ ლოკაციაზე.",
+        hotelDesc: "კომფორტული განთავსება მგზავრებისა და სტუმრებისთვის მოსახერხებელ ლოკაციაზე.",
         tagShop: "მაღაზია",
         shopTitle: "ზოომაღაზია / Pet & Fishing",
         shopDesc: "შინაური ცხოველების საკვები და აქსესუარები, ასევე აღჭურვილობა მონადირეებისა და მეთევზეებისთვის.",
         tagRent: "ქირავდება / FOR RENT",
         rentTitle: "კომერციული ფართი",
         rentDesc: "თავისუფალი კომერციული სივრცე პარტნიორი ბიზნესის ან სერვისის განსათავსებლად.",
-        aboutEyebrow: "პროექტის შესახებ",
-        aboutTitle: "მცხეთიდან ნატახტარში",
-        aboutText: "Two Roots მცხეთაში უკვე ჩამოყალიბებული ბრენდია. ნატახტარის ობიექტი აერთიანებს კაფეს ახალ ფილიალს და დამატებით კომერციულ მიმართულებებს, რაც ადგილს მრავალმხრივ და მიმზიდველს ხდის.",
-        labelLocation: "მდებარეობა",
-        valLocation: "ნატახტარი, მცხეთის მუნიციპალიტეტი, საქართველო",
+        aboutEyebrow: "ლოკაციები",
+        aboutTitle: "მცხეთა და Two Roots Natakhtari",
+        aboutText: "Two Roots ობიექტი მცხეთაში სამთავროს მონასტერთან ახლოს მდებარეობს, ხოლო Two Roots Natakhtari ახალ სივრცეს სთავაზობს სტუმრებს კაფის, სასტუმროს, ზოომაღაზიისა და საიჯარო ფართის სახით.",
+        labelNatakhtari: "ნატახტარი",
+        valNatakhtari: "Two Roots Natakhtari, მცხეთის მუნიციპალიტეტი",
+        labelMtskheta: "მცხეთა",
+        valMtskheta: "Two Roots — სამთავროს მონასტერთან ახლოს",
         labelEmail: "ელ-ფოსტა",
-        labelMain: "მთავარი გვერდი",
         formEyebrow: "კავშირი და იჯარა",
         formTitle: "მოგვწერეთ შეტყობინება",
-        formSub: "დაინტერესებული ხართ ფართის იჯარით, თანამშრომლობით ან ჯავშნით? შეავსეთ ფორმა და გამოგზავნეთ იმეილზე.",
-        optCafe: "Two Roots კაფე / ფილიალი",
+        formSub: "ფართის იჯარის, თანამშრომლობის ან ჯავშნის შესახებ მოგვწერეთ პირდაპირ ელ-ფოსტაზე.",
+        optCafe: "Two Roots Natakhtari — კაფე",
         optHotel: "Two Roots Hotel",
         optShop: "ზოომაღაზია / Pet & Fishing",
         optRent: "ფართის ქირავნობა / For Rent",
         btnSend: "იმეილის გაგზავნა",
-        footerCopy: "© Two Roots Natakhtari • მცხეთის Two Roots კაფის ფილიალი",
+        footerCopy: "© Two Roots Natakhtari • მცხეთა (სამთავროს მონასტერთან ახლოს)",
         namePh: "თქვენი სახელი",
         emailPh: "თქვენი ელ-ფოსტა",
         msgPh: "დაწერეთ თქვენი შეტყობინება...",
         mailOpened: "იხსნება თქვენი საფოსტო პროგრამა მისამართზე: tworoots.mtskheta@gmail.com"
       },
       en: {
-        brandTitle: "TWO ROOTS • NATAKHTARI",
-        brandSub: "Mtskheta Branch / ნატახტარის ფილიალი",
+        brandTitle: "Two Roots Natakhtari",
+        brandSub: "Mtskheta (Near Samtavro Monastery) • Natakhtari",
         navSpaces: "Spaces",
-        navAbout: "Concept",
+        navAbout: "Locations",
         navContact: "Contact",
-        heroBadge: "Natakhtari • Mtskheta Municipality",
-        eyebrow: "NEW BRANCH / ახალი ფილიალი",
-        heroTitle: "Two Roots Cafe Branch & Multi-Purpose Complex in Natakhtari",
-        heroDesc: "Expanding Two Roots from Mtskheta to Natakhtari — a welcoming cafe and garden patio, Two Roots Hotel, Pet & Fishing Shop, and a commercial space available for rent.",
+        heroBadge: "Two Roots Natakhtari • Mtskheta Municipality",
+        eyebrow: "TWO ROOTS • NATAKHTARI",
+        heroTitle: "Two Roots Natakhtari",
+        heroDesc: "Our Two Roots location in Mtskheta is near Samtavro Monastery, while in Natakhtari we present Two Roots Natakhtari — featuring the cafe, Two Roots Hotel, Pet & Fishing Shop, and commercial space for rent.",
         ctaContact: "Get in Touch",
-        ctaMtskheta: "Mtskheta Page",
-        spacesTitle: "Complex Spaces",
-        spacesSub: "Key destinations brought together on one commercial site for locals and travelers.",
+        ctaMtskheta: "Two Roots Mtskheta",
+        spacesTitle: "Two Roots Natakhtari — Spaces",
+        spacesSub: "Dedicated spaces in one location for local guests and travelers.",
         tagCafe: "CAFE & GARDEN",
         cafeTitle: "Two Roots / ორი ფესვი",
-        cafeDesc: "The spirit and flavor of Mtskheta's Two Roots in Natakhtari — coffee, baked goods, garden seating, and warm hospitality.",
+        cafeDesc: "Continuing the Two Roots spirit from Mtskheta (near Samtavro Monastery) at Two Roots Natakhtari — coffee, garden patio, and a welcoming atmosphere.",
         tagHotel: "STAY",
         hotelTitle: "Two Roots Hotel",
-        hotelDesc: "Comfortable hotel accommodation in a convenient location for travelers and guests.",
+        hotelDesc: "Comfortable stay for travelers and guests in a convenient location.",
         tagShop: "RETAIL",
         shopTitle: "Pet & Fishing Shop",
         shopDesc: "Pet food and supplies alongside gear for hunters and anglers.",
         tagRent: "FOR RENT / ქირავდება",
         rentTitle: "Commercial Space",
-        rentDesc: "Available commercial unit ready for a partner business or service.",
-        aboutEyebrow: "ABOUT THE PROJECT",
-        aboutTitle: "From Mtskheta to Natakhtari",
-        aboutText: "Two Roots is already an established name in Mtskheta. The Natakhtari property pairs a new cafe branch with complementary commercial spaces for a versatile destination.",
-        labelLocation: "Location",
-        valLocation: "Natakhtari, Mtskheta Municipality, Georgia",
+        rentDesc: "Commercial space available for rent for a partner business or service.",
+        aboutEyebrow: "LOCATIONS",
+        aboutTitle: "Mtskheta & Two Roots Natakhtari",
+        aboutText: "Two Roots in Mtskheta is near Samtavro Monastery, while Two Roots Natakhtari brings together a cafe space, hotel, pet & fishing shop, and rental commercial space.",
+        labelNatakhtari: "Natakhtari",
+        valNatakhtari: "Two Roots Natakhtari, Mtskheta Municipality",
+        labelMtskheta: "Mtskheta",
+        valMtskheta: "Two Roots — Near Samtavro Monastery",
         labelEmail: "Email",
-        labelMain: "Main Website",
         formEyebrow: "INQUIRIES & LEASING",
         formTitle: "Send Us a Message",
-        formSub: "Interested in leasing space, partnering, or booking? Fill out the form to compose an email.",
-        optCafe: "Two Roots Cafe Branch",
+        formSub: "Reach out by email regarding leasing space, partnership, or bookings.",
+        optCafe: "Two Roots Natakhtari — Cafe",
         optHotel: "Two Roots Hotel",
         optShop: "Pet & Fishing Shop",
         optRent: "Commercial Space For Rent",
         btnSend: "Compose Email",
-        footerCopy: "© Two Roots Natakhtari • Mtskheta Two Roots Cafe Branch",
+        footerCopy: "© Two Roots Natakhtari • Mtskheta (Near Samtavro Monastery)",
         namePh: "Your Name",
         emailPh: "Your Email",
         msgPh: "Write your message...",
