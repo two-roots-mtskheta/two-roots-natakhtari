@@ -5,7 +5,7 @@
 ## 📍 მდებარეობა და მიმდინარე სტატუსი
 - **მისამართი:** მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ
 - **სტატუსი:** მიმდინარეობს ობიექტის განახლება და რეკონსტრუქცია
-- **საერთაშორისო გვერდი:** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
+- **ნატახტარის საერთაშორისო გვერდი (Natakhtari International Page):** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
 
 ## 🏢 რა იქმნება განახლებულ ტერიტორიაზე
 1. **კაფე Two Roots** — მცხეთის Two Roots კაფის ფილიალი
@@ -19,7 +19,7 @@
 - **WhatsApp:** [+995 599 426 782](https://wa.me/995599426782)
 - **ელ-ფოსტა:** tworoots.mtskheta@gmail.com
 - **მცხეთის მთავარი ობიექტი:** [two-roots-mtskheta.github.io](https://two-roots-mtskheta.github.io/)
-- **ნატახტარის საერთაშორისო გვერდი:** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
+- **Natakhtari International Page:** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
 
 ## 📁 რეპოზიტორიუმის სტრუქტურა
 - `index.html` — მთავარი ორენოვანი (ქართული / ინგლისური) გვერდი WhatsApp-ისა და ელ-ფოსტის საკონტაქტო ღილაკებით
@@ -34,7 +34,7 @@ Official landing page for the **Two Roots** location in Natakhtari, Mtskheta.
 ## 📍 Location & Status
 - **Location:** Mtskheta, Natakhtari — Opposite the Lukoil Gas Station
 - **Status:** Currently under renovation and reconstruction
-- **International Page:** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
+- **Natakhtari International Page:** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
 
 ## 🏢 Spaces Taking Shape on Site
 - **Cafe Two Roots** — Branch of Two Roots Mtskheta
