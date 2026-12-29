@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="ka">
+<html lang="ka" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Two Roots — მცხეთა, ნატახტარი | განახლებისა და განვითარების პროცესში</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f4f1ea;
@@ -36,10 +36,14 @@
     }
 
     body {
-      font-family: 'Noto Sans Georgian', 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Noto Sans Georgian', 'Plus Jakarta Sans', 'Noto Sans Arabic', sans-serif;
       background: var(--bg);
       color: var(--ink);
       line-height: 1.65;
+    }
+
+    html[lang="ar"] body {
+      font-family: 'Noto Sans Arabic', 'Plus Jakarta Sans', sans-serif;
     }
 
     .container {
@@ -106,11 +110,13 @@
 
     .lang-switch {
       display: inline-flex;
+      flex-wrap: wrap;
       background: var(--surface-warm);
       border: 1px solid var(--border);
       border-radius: 999px;
       padding: 3px;
       flex-shrink: 0;
+      gap: 2px;
     }
 
     .lang-btn {
@@ -118,9 +124,9 @@
       background: transparent;
       color: var(--ink);
       font-family: inherit;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
-      padding: 6px 12px;
+      padding: 6px 10px;
       border-radius: 999px;
       cursor: pointer;
       transition: background 0.2s, color 0.2s;
@@ -165,7 +171,7 @@
 
     .hero-badge {
       position: absolute;
-      left: 20px;
+      inset-inline-start: 20px;
       bottom: 20px;
       background: rgba(26, 33, 28, 0.88);
       color: #fff;
@@ -203,6 +209,11 @@
       margin-bottom: 10px;
     }
 
+    html[lang="ar"] .eyebrow {
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
     h1 {
       font-size: clamp(1.65rem, 3.1vw, 2.4rem);
       line-height: 1.25;
@@ -220,6 +231,10 @@
       flex-wrap: wrap;
       gap: 10px;
       justify-content: flex-end;
+    }
+
+    html[dir="rtl"] .hero-actions {
+      justify-content: flex-start;
     }
 
     .btn {
@@ -376,6 +391,11 @@
       margin-bottom: 4px;
     }
 
+    html[lang="ar"] .spec-label {
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
     .spec-value {
       font-size: 1.12rem;
       font-weight: 700;
@@ -519,6 +539,11 @@
       letter-spacing: 0.5px;
     }
 
+    html[lang="ar"] .info-label {
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
     .info-value {
       font-weight: 600;
       font-size: 0.96rem;
@@ -646,6 +671,8 @@
       <div class="lang-switch" aria-label="Language switcher">
         <button type="button" class="lang-btn active" data-lang="ka">ქარ</button>
         <button type="button" class="lang-btn" data-lang="en">ENG</button>
+        <button type="button" class="lang-btn" data-lang="ar">العربية</button>
+        <button type="button" class="lang-btn" data-lang="ru">РУС</button>
       </div>
     </div>
   </header>
@@ -661,7 +688,7 @@
               src="file_00000000a03091f6a3633b61bf132d4f.png"
               alt="Two Roots მცხეთა, ნატახტარი — განახლებული კონცეფცია"
             />
-            <div class="img-fallback-note" id="imgFallbackNote">
+            <div class="img-fallback-note" id="imgFallbackNote" data-i18n="imgFallback">
               ფოტო ვერ ჩაიტვირთა. დარწმუნდით, რომ რეპოზიტორიუმის ძირეულ საქაღალდეში ატვირთულია <strong>file_00000000a03091f6a3633b61bf132d4f.png</strong>.
             </div>
             <div class="hero-badge" data-i18n="heroBadge">განახლებისა და განვითარების პროცესში • მალე შევხვდებით</div>
@@ -970,7 +997,7 @@
     <div class="container footer-inner">
       <div data-i18n="footerCopy">© Two Roots • მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ</div>
       <div class="footer-contacts">
-        <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">International Page</a>
+        <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;" data-i18n="footerIntl">International Page</a>
         <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" class="inline-wa-link">WhatsApp: +995 599 426 782</a>
         <a href="mailto:tworoots.mtskheta@gmail.com" style="color: inherit; text-decoration: none;">tworoots.mtskheta@gmail.com</a>
       </div>
@@ -1006,12 +1033,14 @@
 
     const translations = {
       ka: {
+        pageTitle: "Two Roots — მცხეთა, ნატახტარი | განახლებისა და განვითარების პროცესში",
         brandSub: "მცხეთა, ნატახტარი • ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ",
         navLayout: "განლაგება",
         navSpecs: "ტექ. მონაცემები",
         navSpaces: "მიმართულებები",
         navOffer: "კომერციული შეთავაზება",
         navContact: "კონტაქტი",
+        imgFallback: "ფოტო ვერ ჩაიტვირთა. დარწმუნდით, რომ რეპოზიტორიუმის ძირეულ საქაღალდეში ატვირთულია file_00000000a03091f6a3633b61bf132d4f.png.",
         heroBadge: "განახლებისა და განვითარების პროცესში • მალე შევხვდებით",
         eyebrow: "TWO ROOTS • მცხეთა, ნატახტარი",
         heroTitle: "კომერციული და სტუმარმასპინძლობის სივრცე ნატახტარში",
@@ -1105,6 +1134,7 @@
         btnWhatsapp: "WhatsApp-ით გაგზავნა",
         btnSend: "იმეილის გაგზავნა",
         footerCopy: "© Two Roots • მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ",
+        footerIntl: "International Page",
         namePh: "თქვენი სახელი",
         emailPh: "თქვენი ელ-ფოსტა (არასავალდებულო WhatsApp-ისთვის)",
         msgPh: "დაწერეთ თქვენი შეტყობინება...",
@@ -1113,12 +1143,14 @@
         fillRequired: "გთხოვთ შეავსოთ სახელი და შეტყობინების ველი."
       },
       en: {
+        pageTitle: "Two Roots — Mtskheta, Natakhtari | Under Renovation & Development",
         brandSub: "Mtskheta, Natakhtari • Opposite Lukoil Gas Station",
         navLayout: "Layout",
         navSpecs: "Specs",
         navSpaces: "Directions",
         navOffer: "Commercial Offer",
         navContact: "Contact",
+        imgFallback: "Image could not be loaded. Make sure file_00000000a03091f6a3633b61bf132d4f.png is uploaded to the repository root.",
         heroBadge: "Under Renovation & Development • Opening Soon",
         eyebrow: "TWO ROOTS • MTSKHETA, NATAKHTARI",
         heroTitle: "Commercial & Hospitality Hub in Natakhtari",
@@ -1212,12 +1244,233 @@
         btnWhatsapp: "Send via WhatsApp",
         btnSend: "Compose Email",
         footerCopy: "© Two Roots • Mtskheta, Natakhtari — Opposite Lukoil Gas Station",
+        footerIntl: "International Page",
         namePh: "Your Name",
         emailPh: "Your Email (optional for WhatsApp)",
         msgPh: "Write your message...",
         mailOpened: "Opening email client: tworoots.mtskheta@gmail.com",
         waOpened: "Opening WhatsApp: +995 599 426 782",
         fillRequired: "Please enter your name and message."
+      },
+      ar: {
+        pageTitle: "Two Roots — متسخيتا، ناتاختاري | قيد التجديد والتطوير",
+        brandSub: "متسخيتا، ناتاختاري • مقابل محطة وقود لوك أويل",
+        navLayout: "التخطيط",
+        navSpecs: "المواصفات",
+        navSpaces: "الأنشطة",
+        navOffer: "العرض التجاري",
+        navContact: "تواصل معنا",
+        imgFallback: "تعذر تحميل الصورة. تأكد من رفع file_00000000a03091f6a3633b61bf132d4f.png في المجلد الرئيسي للمستودع.",
+        heroBadge: "قيد التجديد والتطوير • الافتتاح قريباً",
+        eyebrow: "TWO ROOTS • متسخيتا، ناتاختاري",
+        heroTitle: "مركز تجاري وضيافة في ناتاختاري",
+        heroDesc: "يقع الموقع في متسخيتا، ناتاختاري — مقابل محطة وقود لوك أويل مباشرة. أرض غير زراعية بمساحة 820 م² وواجهة على الطريق بطول 24 متراً، حيث يجري حالياً تجديد وتطوير المقهى والفندق والمناطق التجارية.",
+        ctaWhatsapp: "واتساب • +995 599 426 782",
+        ctaOffer: "العرض التجاري",
+        ctaMtskheta: "Two Roots متسخيتا",
+        ctaIntl: "الصفحة الدولية",
+        layoutTitle: "التخطيط الفعلي للموقع",
+        layoutSub: "جميع المناطق والمباني مطابقة للمخطط المعماري القائم — دون إضافة أكواخ إضافية.",
+        lzLeft1Title: "الجانب الأيسر • درايف — 20 م²",
+        lzLeft1Desc: "منطقة خدمة سريعة (Drive) مباشرة على الواجهة الأمامية.",
+        lzLeft2Title: "مقهى Two Roots",
+        lzLeft2Desc: "يقع خلف وبجانب منطقة Drive، في المساحة القائمة قبل العشب.",
+        lzCenterTitle: "الجزء الأوسط",
+        lzCenterDesc: "المدخل الرئيسي من جهة الطريق",
+        lzCenterPath: "↓ ممر الوصول إلى الفناء الداخلي ↓",
+        lzCenterNote: "واجهة طريق 24 م",
+        lzRight1Title: "الجانب الأيمن • محل تجاري — 16 م²",
+        lzRight1Desc: "مساحة تجارية متاحة للإيجار في المنطقة الأمامية.",
+        lzRight2Title: "متجر الحيوانات الأليفة — 22 م²",
+        lzRight2Desc: "يقع بجوار المحل التجاري.",
+        lzCourtTitle: "الفناء الداخلي: 3 أكواخ سكنية قائمة",
+        lzCourtDesc: "إجمالي 6 غرف فندقية • البناء القائم دون تغيير",
+        specsTitle: "المواصفات الفنية للموقع",
+        specsSub: "الخصائص الأساسية للبنية التحتية والبيانات المساحية.",
+        sp1Label: "مساحة الأرض",
+        sp1Val: "820 م²",
+        sp2Label: "واجهة الطريق",
+        sp2Val: "24 متراً",
+        sp3Label: "صفة الأرض",
+        sp3Val: "غير زراعية",
+        sp4Label: "الكهرباء",
+        sp4Val: "ثلاثية الطور",
+        sp5Label: "المرافق",
+        sp5Val: "المياه والغاز الطبيعي",
+        sp6Label: "العدادات",
+        sp6Val: "المرافق موصلة والعدادات مركبة",
+        spacesTitle: "الأنشطة الأربعة الرئيسية",
+        spacesSub: "منطقة تجارية أمامية ومساحة طعام مصممة لموقع عالي الحركة على الطريق السريع.",
+        tagCafe: "قيد التجديد",
+        cafeTitle: "مقهى Two Roots",
+        cafeDesc: "مقهى ومساحة طعام خلف وبجانب منطقة Drive قبل العشب. يخضع حالياً للتجديد والتطوير.",
+        tagDrive: "20 م² • الجانب الأيسر",
+        driveTitle: "درايف — 20 م²",
+        driveDesc: "وحدة Drive مدمجة بمساحة 20 م² على الواجهة الأمامية للخدمة السريعة.",
+        tagPet: "22 م² • الجانب الأيمن",
+        petTitle: "متجر الحيوانات الأليفة — 22 م²",
+        petDesc: "مساحة 22 م² بجوار المحل التجاري لأغذية ومستلزمات الحيوانات الأليفة.",
+        tagRent: "16 م² • للإيجار",
+        rentTitle: "محل تجاري — 16 م²",
+        rentDesc: "مساحة تجارية 16 م² للإيجار في الجانب الأيمن برؤية واضحة من الطريق.",
+        hotelEyebrow: "الفناء الداخلي • قيد التجديد",
+        hotelTitle: "فندق من 6 غرف",
+        hotelDesc: "ثلاثة أكواخ سكنية قائمة في الفناء الداخلي بإجمالي 6 غرف فندقية. يخضع حالياً للتجديد والتطوير ولا يعمل بعد كمنشأة مفتوحة.",
+        hsCottages: "أكواخ قائمة",
+        hsRooms: "غرف فندقية",
+        offerTitle: "العرض التجاري",
+        offerSub: "نرحب بالعروض الواقعية والشفافة — تواصل معنا مباشرة لمناقشة الشروط.",
+        of1Tag: "إيجار",
+        of1Title: "تأجير المساحات التجارية",
+        of1Desc: "تأجير المحل بمساحة 16 م² والمناطق التجارية الأخرى بشروط متفق عليها.",
+        of2Tag: "علامات تجارية",
+        of2Title: "التعاون مع العلامات التجارية",
+        of2Desc: "التعاون مع العلامات التجارية المحلية والدولية والموردين وشركاء الخدمة.",
+        of3Tag: "شراكة",
+        of3Title: "شراكة تشغيلية",
+        of3Desc: "إدارة وتطوير مشترك لأنشطة Drive والمقهى والمجالات التجارية.",
+        of4Tag: "استثمار",
+        of4Title: "الاستثمار في التطوير",
+        of4Desc: "مشاركة المستثمرين في تجديد وتشغيل الفندق المكون من 6 غرف ومقهى Two Roots.",
+        aboutEyebrow: "الحالة والموقع",
+        aboutTitle: "تواصل معنا للتفاصيل",
+        aboutText: "المنشأة حالياً في مرحلة التجديد والتطوير. يسعدنا مناقشة فرص الإيجار والشراكة.",
+        labelStatus: "الحالة الحالية",
+        valStatus: "المقهى والفندق قيد التجديد / التطوير",
+        labelAddress: "الموقع",
+        valAddress: "متسخيتا، ناتاختاري — مقابل محطة وقود لوك أويل",
+        labelWhatsapp: "واتساب",
+        waChatLabel: "(مراسلة عبر واتساب)",
+        labelEmail: "البريد الإلكتروني",
+        labelMain: "موقع متسخيتا",
+        labelIntl: "الصفحة الدولية لناتاختاري",
+        formEyebrow: "تواصل",
+        formTitle: "أرسل عرضاً",
+        formSub: "تواصل عبر واتساب أو البريد الإلكتروني بخصوص الإيجار أو التعاون أو الشراكة التشغيلية أو الاستثمار.",
+        optRent: "إيجار مساحة تجارية (16 م²)",
+        optCollab: "التعاون مع العلامات التجارية",
+        optPartner: "شراكة تشغيلية",
+        optInvest: "استثمار (المقهى والفندق)",
+        btnWhatsapp: "إرسال عبر واتساب",
+        btnSend: "إرسال بريد إلكتروني",
+        footerCopy: "© Two Roots • متسخيتا، ناتاختاري — مقابل محطة وقود لوك أويل",
+        footerIntl: "الصفحة الدولية",
+        namePh: "اسمك",
+        emailPh: "بريدك الإلكتروني (اختياري لواتساب)",
+        msgPh: "اكتب رسالتك...",
+        mailOpened: "جاري فتح تطبيق البريد الإلكتروني: tworoots.mtskheta@gmail.com",
+        waOpened: "جاري فتح واتساب: +995 599 426 782",
+        fillRequired: "يرجى إدخال الاسم والرسالة."
+      },
+      ru: {
+        pageTitle: "Two Roots — Мцхета, Натахтари | На этапе обновления и развития",
+        brandSub: "Мцхета, Натахтари • Напротив АЗС Лукойл",
+        navLayout: "План",
+        navSpecs: "Характеристики",
+        navSpaces: "Направления",
+        navOffer: "Коммерческое предложение",
+        navContact: "Контакты",
+        imgFallback: "Не удалось загрузить фото. Убедитесь, что в корне репозитория загружен файл file_00000000a03091f6a3633b61bf132d4f.png.",
+        heroBadge: "В процессе обновления и развития • Скоро открытие",
+        eyebrow: "TWO ROOTS • МЦХЕТА, НАТАХТАРИ",
+        heroTitle: "Коммерческое и гостиничное пространство в Натахтари",
+        heroDesc: "Участок расположен в Мцхете, Натахтари — напротив АЗС Лукойл. 820 м² земли несельскохозяйственного назначения с фасадом 24 м, где на этапе обновления и развития находятся кафе, отель и коммерческие зоны.",
+        ctaWhatsapp: "WhatsApp • +995 599 426 782",
+        ctaOffer: "Коммерческое предложение",
+        ctaMtskheta: "Two Roots Мцхета",
+        ctaIntl: "International Page",
+        layoutTitle: "Реальный план территории",
+        layoutSub: "Все зоны и строения расположены согласно существующему архитектурному плану — без дополнительных коттеджей.",
+        lzLeft1Title: "Левая сторона • Drive — 20 м²",
+        lzLeft1Desc: "Зона быстрого обслуживания Drive прямо у переднего фасада.",
+        lzLeft2Title: "Two Roots Café",
+        lzLeft2Desc: "Расположено за и рядом с зоной Drive, на участке до газона.",
+        lzCenterTitle: "Центральная часть",
+        lzCenterDesc: "Главный вход со стороны трассы",
+        lzCenterPath: "↓ Проезд во внутренний двор ↓",
+        lzCenterNote: "Фасад к трассе 24 м",
+        lzRight1Title: "Правая сторона • Коммерческий магазин — 16 м²",
+        lzRight1Desc: "Коммерческая площадь в аренду в передней зоне.",
+        lzRight2Title: "Зоомагазин — 22 м²",
+        lzRight2Desc: "Расположен рядом с коммерческим магазином.",
+        lzCourtTitle: "Внутренний двор: 3 существующих жилых коттеджа",
+        lzCourtDesc: "Всего 6 гостиничных номеров • Существующая застройка без изменений",
+        specsTitle: "Технические характеристики участка",
+        specsSub: "Основные инфраструктурные и кадастровые параметры.",
+        sp1Label: "Площадь участка",
+        sp1Val: "820 м²",
+        sp2Label: "Фасад к трассе",
+        sp2Val: "24 метра",
+        sp3Label: "Статус земли",
+        sp3Val: "Несельскохозяйственного назначения",
+        sp4Label: "Электроснабжение",
+        sp4Val: "Трёхфазное",
+        sp5Label: "Коммуникации",
+        sp5Val: "Вода и природный газ",
+        sp6Label: "Учёт",
+        sp6Val: "Коммуникации подведены, счётчики установлены",
+        spacesTitle: "Четыре основных направления",
+        spacesSub: "Передняя коммерческая зона и пространство питания рассчитаны на высокий трафик.",
+        tagCafe: "В процессе обновления",
+        cafeTitle: "Two Roots Café",
+        cafeDesc: "Кафе и зона питания за и рядом с Drive, до газона. На данный момент идёт обновление и развитие.",
+        tagDrive: "20 м² • Левая сторона",
+        driveTitle: "Drive — 20 м²",
+        driveDesc: "Компактный формат Drive 20 м² на фасаде для быстрого придорожного сервиса.",
+        tagPet: "22 м² • Правая сторона",
+        petTitle: "Зоомагазин — 22 м²",
+        petDesc: "Площадь 22 м² рядом с коммерческим магазином для кормов, аксессуаров и товаров для животных.",
+        tagRent: "16 м² • Сдаётся",
+        rentTitle: "Коммерческий магазин — 16 м²",
+        rentDesc: "Коммерческое помещение 16 м² в аренду справа с высокой видимостью с дороги.",
+        hotelEyebrow: "Внутренний двор • В процессе обновления",
+        hotelTitle: "Отель на 6 номеров",
+        hotelDesc: "Во внутреннем дворе находятся три существующих жилых коттеджа — всего 6 гостиничных номеров. Объект на этапе обновления и развития и пока не работает как открытый отель.",
+        hsCottages: "Коттеджа",
+        hsRooms: "Гостиничных номера",
+        offerTitle: "Коммерческое предложение",
+        offerSub: "Рассмотрим реалистичные и прозрачные предложения — свяжитесь с нами напрямую для уточнения условий.",
+        of1Tag: "Аренда",
+        of1Title: "Аренда коммерческих площадей",
+        of1Desc: "Аренда магазина 16 м² и других коммерческих зон на согласованных условиях.",
+        of2Tag: "Бренды",
+        of2Title: "Сотрудничество с брендами",
+        of2Desc: "Взаимодействие с локальными и международными брендами, поставщиками и партнёрами.",
+        of3Tag: "Партнёрство",
+        of3Title: "Операционное партнёрство",
+        of3Desc: "Совместное управление и развитие направлений Drive, кафе и ритейла.",
+        of4Tag: "Инвестиции",
+        of4Title: "Инвестиции в развитие",
+        of4Desc: "Участие инвесторов в обновлении и запуске отеля на 6 номеров и Two Roots Café.",
+        aboutEyebrow: "Статус и локация",
+        aboutTitle: "Свяжитесь с нами для деталей",
+        aboutText: "Объект находится на этапе обновления и развития. Будем рады обсудить аренду и партнёрство.",
+        labelStatus: "Текущий статус",
+        valStatus: "Кафе и отель находятся в процессе обновления / развития",
+        labelAddress: "Локация",
+        valAddress: "Мцхета, Натахтари — напротив АЗС Лукойл",
+        labelWhatsapp: "WhatsApp",
+        waChatLabel: "(Написать в WhatsApp)",
+        labelEmail: "Эл. почта",
+        labelMain: "Объект в Мцхете",
+        labelIntl: "Natakhtari International Page",
+        formEyebrow: "Связь",
+        formTitle: "Отправить предложение",
+        formSub: "Напишите в WhatsApp или на email по вопросам аренды, сотрудничества, партнёрства или инвестиций.",
+        optRent: "Аренда коммерческой площади (16 м²)",
+        optCollab: "Сотрудничество с брендами",
+        optPartner: "Операционное партнёрство",
+        optInvest: "Инвестиции (кафе и отель)",
+        btnWhatsapp: "Отправить в WhatsApp",
+        btnSend: "Отправить email",
+        footerCopy: "© Two Roots • Мцхета, Натахтари — напротив АЗС Лукойл",
+        footerIntl: "International Page",
+        namePh: "Ваше имя",
+        emailPh: "Ваш email (необязательно для WhatsApp)",
+        msgPh: "Напишите ваше сообщение...",
+        mailOpened: "Открывается почтовый клиент: tworoots.mtskheta@gmail.com",
+        waOpened: "Открывается WhatsApp: +995 599 426 782",
+        fillRequired: "Пожалуйста, заполните имя и сообщение."
       }
     };
 
@@ -1228,10 +1481,15 @@
     function applyLanguage(lang) {
       currentLang = lang;
       document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
       langButtons.forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.lang === lang);
       });
+
+      if (translations[lang].pageTitle) {
+        document.title = translations[lang].pageTitle;
+      }
 
       document.querySelectorAll("[data-i18n]").forEach((el) => {
         const key = el.getAttribute("data-i18n");
@@ -1267,6 +1525,7 @@
       }
       const text = [
         "Two Roots — Natakhtari Inquiry",
+        `Lang: ${currentLang.toUpperCase()}`,
         `Name: ${name}`,
         email ? `Email: ${email}` : null,
         `Topic: ${topic}`,
@@ -1285,7 +1544,7 @@
         return;
       }
       const subject = encodeURIComponent(`Two Roots Natakhtari — ${topic}`);
-      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email || "Not provided"}\nTopic: ${topic}\n\nMessage:\n${message}`);
+      const body = encodeURIComponent(`Lang: ${currentLang.toUpperCase()}\nName: ${name}\nEmail: ${email || "Not provided"}\nTopic: ${topic}\n\nMessage:\n${message}`);
       window.location.href = `mailto:tworoots.mtskheta@gmail.com?subject=${subject}&body=${body}`;
       formStatus.textContent = translations[currentLang].mailOpened;
     });
