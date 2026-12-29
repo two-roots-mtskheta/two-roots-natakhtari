@@ -70,10 +70,25 @@
     }
 
     .brand {
-      display: flex;
-      flex-direction: column;
+      display: inline-flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 10px;
       text-decoration: none;
       color: var(--ink);
+    }
+
+    .brand-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
     }
 
     .brand-title {
@@ -486,8 +501,11 @@
   <header>
     <div class="container nav-wrap">
       <a href="index.html" class="brand">
-        <span class="brand-title">Two Roots</span>
-        <span class="brand-sub" data-i18n="brandSub">მცხეთა, ნატახტარი • ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ</span>
+        <img src="logo.png" alt="Two Roots logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-title">Two Roots</span>
+          <span class="brand-sub" data-i18n="brandSub">მცხეთა, ნატახტარი • ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ</span>
+        </span>
       </a>
 
       <nav>
@@ -1052,7 +1070,7 @@
         sClassLbl: "Категория земли",
         sClassVal: "Несельскохозяйственного назначения",
         sPowerLbl: "Электроснабжение",
-        sPowerVal: "Трёхфазное",
+        sPowerVal: "Три фазы",
         sWaterLbl: "Вода",
         sWaterVal: "Подведена",
         sGasLbl: "Природный газ",
