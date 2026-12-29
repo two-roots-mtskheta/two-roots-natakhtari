@@ -1,47 +1,39 @@
-# Two Roots Natakhtari
+# Two Roots — ნატახტარი (მცხეთის მუნიციპალიტეტი)
 
-Official repository and GitHub Pages deployment for **Two Roots Natakhtari** (Mtskheta Municipality, Georgia — opposite the Lukoil petrol station).
+საერთაშორისო და ადგილობრივი სტატიკური ვებსაიტი (GitHub Pages) **Two Roots**-ის ნატახტარის ტერიტორიისთვის (ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ). პროექტი ამჟამად იმყოფება განახლებისა და განვითარების ეტაპზე.
 
-- **Live Homepage:** https://two-roots-mtskheta.github.io/two-roots-natakhtari/
-- **Commercial Opportunities Page:** https://two-roots-mtskheta.github.io/two-roots-natakhtari/commercial.html
+## ძირითადი ფაილები
 
-## Structure
+* `index.html` — მთავარი გვერდი (Hero, რეალური განლაგების სქემა, ტექნიკური მონაცემები, 4 მიმართულება, 6-ნომრიანი სასტუმროს ბლოკი, კომერციული შეთავაზების მიმოხილვა და საკონტაქტო ფორმა WhatsApp/Email ინტეგრაციით).
+* `commercial.html` — კომერციული შეთავაზების, იჯარისა და პარტნიორობის გვერდი.
+* `logo.png` — Two Roots-ის მრგვალი ლოგო (ატვირთული უნდა იყოს რეპოზიტორიუმის ძირეულ საქაღალდეში).
+* `file_00000000a03091f6a3633b61bf132d4f.png` — მთავარი Hero ფოტო (fallback-ებით: `hero-render.jpg`, `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg`).
+* `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg` — არქიტექტურული რენდერი.
+* `coffee.jpg` — Two Roots Café-ის ვიზუალი.
 
-- `index.html` — Main property overview, layout diagram, technical specifications, inquiry form, and navigation to the commercial page.
-- `commercial.html` — Dedicated commercial opportunities, leasing, partnership, and investment page.
-- Asset files in the repository root:
-  - `file_00000000a03091f6a3633b61bf132d4f.png`
-  - `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg`
-  - `coffee.jpg`
+## ენების მხარდაჭერა
 
-## Multilingual Support
+ორივე HTML გვერდს აქვს კლიენტის მხარეს (JavaScript) გადამრთველი ოთხ ენაზე:
 
-Both `index.html` and `commercial.html` include client-side switching across four languages:
+* ქართული (`ka`)
+* ინგლისური (`en`)
+* არაბული (`ar`, `dir="rtl"`)
+* რუსული (`ru`)
 
-- **Georgian (`ka`)** — `ქარ` (`LTR`)
-- **English (`en`)** — `ENG` (`LTR`)
-- **Arabic (`ar`)** — `العربية` (`RTL`)
-- **Russian (`ru`)** — `РУС` (`LTR`)
+## ობიექტის მოკლე მონაცემები
 
-## Property & Commercial Summary
+* **მდებარეობა:** მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ
+* **მიწის ფართობი:** 820 მ² (არასასოფლო-სამეურნეო)
+* **გზის ფასადი:** 24 მეტრი
+* **კომუნიკაციები:** სამი ფაზა ელექტროენერგია, წყალი, ბუნებრივი აირი, მრიცხველები დამონტაჟებულია
+* **ზონები:** Drive (20 მ²), კომერციული მაღაზია (18 მ² — გასაქირავებელი), ცხოველების მაღაზია (22 მ²), Two Roots Café (განახლების პროცესში), 3 კოტეჯი / 6 ნომერი (განახლების პროცესში)
 
-- **Location:** Natakhtari, Mtskheta Municipality, Georgia — opposite the Lukoil petrol station
-- **Total land area:** 820 m²
-- **Road frontage:** 24 meters
-- **Land classification:** Non-agricultural
-- **Utilities:** Three-phase electricity, water connected, natural gas connected, utility meters installed
-- **Commercial & hospitality zones:**
-  - **Drive (20 m²):** Roadside drive-through space for quick-service and takeaway concepts
-  - **Commercial Shop (18 m²):** Available for long-term lease
-  - **Pet Shop (22 m²):** Existing commercial unit (not advertised as available for lease unless explicitly confirmed)
-  - **Two Roots Café:** Development/renovation opportunity behind and alongside the Drive unit toward the lawn (not yet operating as an open café)
-  - **Hotel:** Three existing cottages (6 rooms total) in the inner courtyard, currently undergoing renovation/development (not yet operational)
+## კონტაქტი
 
-## Direct Contact
+* **WhatsApp:** +995 599 426 782
+* **Email:** tworoots.mtskheta@gmail.com
 
-- **WhatsApp:** +995 599 426 782 (https://wa.me/995599426782)
-- **Email:** tworoots.mtskheta@gmail.com
+## GitHub Pages-ზე ატვირთვის ჩეკლისტი
 
-## Deployment Notes
-
-Upload `index.html`, `commercial.html`, `README.md`, and all referenced image files to the repository root and keep GitHub Pages enabled on the published branch. No pricing, investment figures, or guaranteed return projections are published in the site copy.
+1. რეპოზიტორიუმის root საქაღალდეში ატვირთეთ `index.html`, `commercial.html`, `logo.png` და ყველა გამოყენებული სურათი (ფაილების სახელები უნდა ემთხვეოდეს `src` ატრიბუტებს, განსაკუთრებით Linux/GitHub Pages-ზე case-sensitivity-ის გამო).
+2. `Settings → Pages` განყოფილებაში ჩართეთ deploy შესაბამისი branch-იდან და გადაამოწმეთ ორივე გვერდის ჩატვირთვა.
