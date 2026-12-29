@@ -1,58 +1,39 @@
-# Two Roots — მცხეთა, ნატახტარი
+# Two Roots — Mtskheta, Natakhtari
 
-ლენდინგ-გვერდი და კომერციული მიმოხილვა **Two Roots** სივრცისთვის მცხეთაში, ნატახტარში (ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ). ობიექტი ამჟამად იმყოფება განახლებისა და განვითარების პროცესში.
+Static multi-language landing page (`ka`, `en`, `ar`, `ru`) for the **Two Roots** commercial and hospitality site in **Natakhtari, Mtskheta Municipality, Georgia** — directly opposite the Lukoil gas station along the Georgian Military Highway (S3) corridor, **17 km from Tbilisi Mall**.
 
-## სტრატეგიული მდებარეობა (Why Natakhtari)
+## Key Site Facts
 
-* **ლოკაცია:** ნატახტარი, მცხეთის მუნიციპალიტეტი, საქართველო (ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ)
-* **მანძილი თბილისიდან:** დაახლოებით 23 კმ საგზაო მანძილი ცენტრალურ თბილისამდე
-* **სატრანსპორტო დერეფანი:** საქართველოს სამხედრო გზის (S3) დერეფანი, რომელიც აკავშირებს მცხეთის მიმართულებას გუდაურთან, ყაზბეგთან და ზემო ლარსის სასაზღვრო გამშვებ პუნქტთან
-* **ავიაცია:** სიახლოვეს მდებარეობს ნატახტრის აეროდრომი (`UGSA`) შიდა ფრენებისთვის (განრიგისა და ამინდის პირობების მიხედვით)
-* **ფასადი და მიწა:** პირდაპირი ფასადი ცენტრალურ მაგისტრალზე, 24 მეტრი გზის ფასადი, 820 მ² არასასოფლო-სამეურნეო მიწა
-* **კომუნიკაციები:** სამი ფაზა ელექტროენერგია, წყალი და ბუნებრივი აირი მიყვანილია, მრიცხველები დამონტაჟებულია
+- **Location:** Mtskheta, Natakhtari (opposite Lukoil gas station)
+- **Distance reference:** 17 km from Tbilisi Mall
+- **Land area:** 820 m² (non-agricultural)
+- **Road frontage:** 24 m
+- **Utilities:** Three-phase electricity, water, and natural gas connected with meters installed
+- **Site layout (existing plan):**
+  - **Left side:** Drive — 20 m²; **Two Roots Café** behind/beside Drive (under renovation/development)
+  - **Right side:** Commercial shop — 18 m² (for rent/lease); Pet shop — 22 m² (not advertised as vacant)
+  - **Inner courtyard:** 3 existing residential cottages totaling 6 hotel rooms (under renovation/development)
 
-## ძირითადი ობიექტები და სტატუსი
+## Status Separation
 
-* **Drive:** 20 მ² (მარცხენა მხარე, წინა ფასადი)
-* **Two Roots Café:** განახლებისა და განვითარების პროცესშია (ჯერ არ ფუნქციონირებს)
-* **კომერციული მაღაზია:** 18 მ² (გასაქირავებელი, მარჯვენა მხარე)
-* **ცხოველების მაღაზია:** 22 მ² (კომერციული მაღაზიის გვერდით; არ არის გამოცხადებული თავისუფლად)
-* **შიდა ეზო / სასტუმრო:** 3 არსებული საცხოვრებელი კოტეჯი, სულ 6 სასტუმრო ნომერი (განახლებისა და განვითარების პროცესშია, ჯერ არ ფუნქციონირებს)
+- **Existing / commercial reference:** 820 m² plot, 24 m frontage, 18 m² commercial shop.
+- **Under renovation & development (not yet open):** Two Roots Café and the 6-room hotel.
+- **Not vacant:** 22 m² pet shop.
 
-## ბიზნეს-პარტნიორობის შესაძლებლობები
+## Files & Assets
 
-* გრძელვადიანი კომერციული მოიჯარეები (18 მ² ფართი)
-* სავაჭრო ბრენდები და ბიზნეს-ქსელები
-* კაფის ოპერატორები და სტუმარმასპინძლობის სპეციალისტები
-* 6-ნომრიანი სასტუმროს ოპერატორები
-* სტრატეგიული პარტნიორები და ინვესტორები
+Place these files in the repository root so `index.html` loads them cleanly:
 
-## დიზაინი და ფერები
+- `index.html` — Main 4-language landing page (`ka`, `en`, `ar`, `ru`, with RTL support for `ar`)
+- `commercial.html` — Linked commercial offer page
+- `file_00000000a03091f6a3633b61bf132d4f.png` — Primary hero image (with fallback candidates `hero-render.jpg` and `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg`)
+- `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg` — Layout section architectural render
+- `coffee.jpg` — Two Roots Café zone image
 
-* **ფონი:** მარგალიტისფერ-ნაცრისფერი გრადიენტი (`#f4f6fb` / `#f8f9fc` / `#e9eef7`)
-* **სათაურები და ბრენდ-აქცენტი:** ღრმა ინდიგო (`#0f2942`, hover `#193d61`)
-* **მარკეტინგული აქცენტი:** მარჯნისფერი/ტერაკოტა (`#e05a47`, soft `#e05a47` 14%)
-* **ტექსტი:** მუქი (`#111827`) და მეორეხარისხოვანი (`#4b5563`)
+## Contact & Links
 
-## ფუნქციონალი
-
-* 4 ენის გადამრთველი (`ქარ`, `ENG`, `العربية`, `РУС`, RTL მხარდაჭერით არაბულისთვის)
-* სექციები: რატომ ნატახტარი, განლაგება, ტექ. მონაცემები, მიმართულებები, პარტნიორობა, 6-ნომრიანი სასტუმრო, კომერციული შეთავაზება, კონტაქტი
-* მოთხოვნის ფორმა WhatsApp-ის (`wa.me`) და ელ-ფოსტის (`mailto:`) ინტეგრაციით
-
-## საჭირო ფაილები რეპოზიტორიუმის ძირში
-
-* `index.html` (მთავარი გვერდი)
-* `commercial.html` (კომერციული შეთავაზების გვერდი)
-* `file_00000000a03091f6a3633b61bf132d4f.png` (Hero ფოტო; fallback-ში გამოიყენება `hero-render.jpg` და `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg`)
-* `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg` (განლაგების რენდერი)
-* `coffee.jpg` (კაფეს ფოტო)
-
-## კონტაქტი და ბმულები
-
-* **ვებგვერდი:** https://two-roots-mtskheta.github.io/two-roots-natakhtari/
-* **WhatsApp:** +995 599 426 782
-* **ელ-ფოსტა:** tworoots.mtskheta@gmail.com
-* **Google Maps:** https://maps.app.goo.gl/h1LpizN8DAha2D2w9
-* **Two Roots მცხეთა:** https://two-roots-mtskheta.github.io/
-* **International Page:** https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/
+- **WhatsApp:** `+995 599 426 782`
+- **Email:** `tworoots.mtskheta@gmail.com`
+- **Google Maps:** `https://maps.app.goo.gl/h1LpizN8DAha2D2w9`
+- **Two Roots Mtskheta:** `https://two-roots-mtskheta.github.io/`
+- **Natakhtari International Page:** `https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/`
