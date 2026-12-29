@@ -11,14 +11,13 @@ Static multi-language landing page (`ka`, `en`, `ar`, `ru`) for the **Two Roots*
 - **Utilities:** Three-phase electricity, water, and natural gas connected with meters installed
 - **Site layout (existing plan):**
   - **Left side:** Drive — 20 m²; **Two Roots Café** behind/beside Drive (under renovation/development)
-  - **Right side:** Commercial shop — 18 m² (for rent/lease); Pet shop — 22 m² (not advertised as vacant)
+  - **Right side:** Commercial shop — 18 m² (for rent/lease); Pet shop — 22 m²
   - **Inner courtyard:** 3 existing residential cottages totaling 6 hotel rooms (under renovation/development)
 
 ## Status Separation
 
 - **Existing / commercial reference:** 820 m² plot, 24 m frontage, 18 m² commercial shop.
 - **Under renovation & development (not yet open):** Two Roots Café and the 6-room hotel.
-- **Not vacant:** 22 m² pet shop.
 
 ## Files & Assets
 
