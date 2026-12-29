@@ -344,18 +344,6 @@
       color: var(--muted);
     }
 
-    .location-note {
-      font-size: 0.88rem;
-      color: var(--muted);
-      padding-top: 12px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -453,17 +441,6 @@
 
     .feature-panel.dark p {
       color: rgba(245, 242, 235, 0.89);
-    }
-
-    .status-note {
-      margin-top: 18px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--bronze);
-      border-radius: 14px;
-      padding: 16px 20px;
-      color: var(--muted);
-      font-size: 0.9rem;
     }
 
     .specs-grid {
@@ -652,7 +629,7 @@
           <span class="eyebrow" data-i18n="locEyebrow">ლოკაციის უპირატესობები</span>
           <h2 data-i18n="locTitle">რატომ ნატახტარი — სტრატეგიული მდებარეობა</h2>
           <p data-i18n="locSub">
-            ნატახტარი (მცხეთის მუნიციპალიტეტი, საქართველო) მდებარეობს ცენტრალური მაგისტრალის პირდაპირ ფასადზე, ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ — დაახლოებით 17 კმ საავტომობილო მანძილზე თბილისი მოლიდან (არა ცენტრალური თბილისიდან).
+            ნატახტარი (მცხეთის მუნიციპალიტეტი, საქართველო) მდებარეობს ცენტრალური მაგისტრალის პირდაპირ ფასადზე, ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ — დაახლოებით 17 კმ საავტომობილო მანძილზე თბილისი მოლიდან.
           </p>
         </div>
 
@@ -664,17 +641,12 @@
             </div>
             <div class="location-item">
               <h3 data-i18n="liAirportTitle">ნატახტრის აეროდრომი (UGSA)</h3>
-              <p data-i18n="liAirportDesc">ნატახტრის აეროდრომი (UGSA) მდებარეობს სიახლოვეს როგორც ლოკაციის დამატებითი უპირატესობა (ობიექტი არ არის აეროპორტის ტერიტორიაზე ან ტერმინალთან მიერთებული).</p>
+              <p data-i18n="liAirportDesc">ნატახტრის აეროდრომი (UGSA) მდებარეობს სიახლოვეს როგორც ლოკაციის დამატებითი უპირატესობა.</p>
             </div>
             <div class="location-item">
               <h3 data-i18n="liSpecsTitle">ფასადი, მიწა და კომუნიკაციები</h3>
               <p data-i18n="liSpecsDesc">პირდაპირი ფასადი ცენტრალურ გზაზე (24 მ), 820 მ² არასასოფლო-სამეურნეო მიწა; სამფაზიანი ელექტროენერგია, წყალი და ბუნებრივი აირი მიყვანილია, მრიცხველები დამონტაჟებულია.</p>
             </div>
-          </div>
-
-          <div class="location-note">
-            <span data-i18n="locNote">მანძილი თბილისი მოლამდე (დაახლ. 17 კმ) არის საავტომობილო გზის შეფასება და ექვემდებარება ზუსტი მარშრუტის გადამოწმებას რუკაზე.</span>
-            <a href="https://maps.app.goo.gl/v9o7KhTcNAdkNXRn7" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="btnMaps">Google Maps</a>
           </div>
         </div>
       </div>
@@ -795,10 +767,6 @@
             <h3 data-i18n="p5Title">სასტუმროს მართვა და სტრატეგიული პარტნიორები</h3>
             <p data-i18n="p5Desc">მართვის პარტნიორობა და ინვესტიცია 6-ნომრიანი სასტუმროს განახლებისა და განვითარების პროცესში.</p>
           </article>
-        </div>
-
-        <div class="status-note" data-i18n="partDisclaimer">
-          სტატუსის გამიჯვნა: 18 მ² კომერციული მაღაზია და 20 მ² Drive ზონა წარმოდგენილია არსებული გეგმის მიხედვით; 22 მ² ცხოველების მაღაზია არ არის გამოცხადებული თავისუფლად; Two Roots Café და 6-ნომრიანი სასტუმრო განახლების/განვითარების პროცესშია. საიტზე არ ქვეყნდება საიჯარო ფასები, საინვესტიციო თანხები, პროგნოზირებული მოგება ან გარანტირებული შემოსავალი.
         </div>
       </div>
     </section>
@@ -921,14 +889,13 @@
         btnMaps: "Google Maps",
         locEyebrow: "ლოკაციის უპირატესობები",
         locTitle: "რატომ ნატახტარი — სტრატეგიული მდებარეობა",
-        locSub: "ნატახტარი (მცხეთის მუნიციპალიტეტი, საქართველო) მდებარეობს ცენტრალური მაგისტრალის პირდაპირ ფასადზე, ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ — დაახლოებით 17 კმ საავტომობილო მანძილზე თბილისი მოლიდან (არა ცენტრალური თბილისიდან).",
+        locSub: "ნატახტარი (მცხეთის მუნიციპალიტეტი, საქართველო) მდებარეობს ცენტრალური მაგისტრალის პირდაპირ ფასადზე, ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ — დაახლოებით 17 კმ საავტომობილო მანძილზე თბილისი მოლიდან.",
         liCorridorTitle: "S3 სატრანსპორტო დერეფანი",
         liCorridorDesc: "დაკავშირებულია საქართველოს სამხედრო გზის (S3) დერეფანთან გუდაურის, ყაზბეგისა და ზემო ლარსის სასაზღვრო გამშვები პუნქტის მიმართულებით.",
         liAirportTitle: "ნატახტრის აეროდრომი (UGSA)",
-        liAirportDesc: "ნატახტრის აეროდრომი (UGSA) მდებარეობს სიახლოვეს როგორც ლოკაციის დამატებითი უპირატესობა (ობიექტი არ არის აეროპორტის ტერიტორიაზე ან ტერმინალთან მიერთებული).",
+        liAirportDesc: "ნატახტრის აეროდრომი (UGSA) მდებარეობს სიახლოვეს როგორც ლოკაციის დამატებითი უპირატესობა.",
         liSpecsTitle: "ფასადი, მიწა და კომუნიკაციები",
         liSpecsDesc: "პირდაპირი ფასადი ცენტრალურ გზაზე (24 მ), 820 მ² არასასოფლო-სამეურნეო მიწა; სამფაზიანი ელექტროენერგია, წყალი და ბუნებრივი აირი მიყვანილია, მრიცხველები დამონტაჟებულია.",
-        locNote: "მანძილი თბილისი მოლამდე (დაახლ. 17 კმ) არის საავტომობილო გზის შეფასება და ექვემდებარება ზუსტი მარშრუტის გადამოწმებას რუკაზე.",
         retailEyebrow: "A. კომერციული სავაჭრო სივრცეები",
         retailTitle: "კომერციული ფართები ტრასისპირა ფასადზე",
         retailSub: "არსებული არქიტექტურული განლაგების მიხედვით წარმოდგენილი სავაჭრო და სერვისის ერთეულები.",
@@ -969,7 +936,6 @@
         p5Tag: "სასტუმრო • განვითარებაში",
         p5Title: "სასტუმროს მართვა და სტრატეგიული პარტნიორები",
         p5Desc: "მართვის პარტნიორობა და ინვესტიცია 6-ნომრიანი სასტუმროს განახლებისა და განვითარების პროცესში.",
-        partDisclaimer: "სტატუსის გამიჯვნა: 18 მ² კომერციული მაღაზია და 20 მ² Drive ზონა წარმოდგენილია არსებული გეგმის მიხედვით; 22 მ² ცხოველების მაღაზია არ არის გამოცხადებული თავისუფლად; Two Roots Café და 6-ნომრიანი სასტუმრო განახლების/განვითარების პროცესშია. საიტზე არ ქვეყნდება საიჯარო ფასები, საინვესტიციო თანხები, პროგნოზირებული მოგება ან გარანტირებული შემოსავალი.",
         infoEyebrow: "ტექნიკური ინფორმაცია",
         infoTitle: "ობიექტის მონაცემები და მდებარეობა",
         infoSub: "ნატახტარი, მცხეთის მუნიციპალიტეტი, საქართველო — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ.",
@@ -1017,14 +983,13 @@
         btnMaps: "Google Maps",
         locEyebrow: "Location Advantages",
         locTitle: "Why Natakhtari — Strategic Location",
-        locSub: "Natakhtari (Mtskheta Municipality, Georgia) sits directly on the central highway opposite the Lukoil petrol station — approximately 17 km by road from Tbilisi Mall (not central Tbilisi).",
+        locSub: "Natakhtari (Mtskheta Municipality, Georgia) sits directly on the central highway opposite the Lukoil petrol station — approximately 17 km by road from Tbilisi Mall.",
         liCorridorTitle: "S3 Transport Corridor",
         liCorridorDesc: "Connected to the Georgian Military Highway (S3) transport corridor toward Gudauri, Kazbegi, and the Upper Lars border crossing.",
         liAirportTitle: "Natakhtari Aerodrome (UGSA)",
-        liAirportDesc: "Natakhtari Aerodrome (UGSA) is nearby as a regional location advantage (the property is not inside the airport or connected to a terminal).",
+        liAirportDesc: "Natakhtari Aerodrome (UGSA) is nearby as a regional location advantage.",
         liSpecsTitle: "Frontage, Land & Utilities",
         liSpecsDesc: "24 m direct highway frontage on 820 m² non-agricultural land; three-phase electricity, water, and natural gas connected with meters installed.",
-        locNote: "The approximately 17 km figure to Tbilisi Mall is a road-distance estimate subject to verification against the exact pin route.",
         retailEyebrow: "A. Commercial Retail Spaces",
         retailTitle: "Roadside Retail & Service Units",
         retailSub: "Commercial spaces presented strictly according to the existing site layout.",
@@ -1065,7 +1030,6 @@
         p5Tag: "Hotel • In Development",
         p5Title: "Hotel Management & Strategic Partners",
         p5Desc: "Management partnership and investment for renovating and launching the six-room hotel.",
-        partDisclaimer: "Status separation: The 18 m² shop and 20 m² Drive unit reflect the current plan; the 22 m² pet shop is not advertised as vacant; Two Roots Café and the six-room hotel are under renovation/development. No rental prices, investment amounts, projected profits, or guaranteed returns are published.",
         infoEyebrow: "Property Information",
         infoTitle: "Technical Specifications & Location",
         infoSub: "Natakhtari, Mtskheta Municipality, Georgia — opposite the Lukoil petrol station.",
@@ -1113,14 +1077,13 @@
         btnMaps: "خرائط جوجل",
         locEyebrow: "مزايا الموقع",
         locTitle: "لماذا ناتاختاري — الموقع الاستراتيجي",
-        locSub: "تقع ناتاختاري (بلدية متسخيتا، جورجيا) على واجهة الطريق الرئيسي مقابل محطة وقود لوك أويل — على بُعد نحو 17 كم براً من تبليسي مول (وليس وسط تبليسي).",
+        locSub: "تقع ناتاختاري (بلدية متسخيتا، جورجيا) على واجهة الطريق الرئيسي مقابل محطة وقود لوك أويل — على بُعد نحو 17 كم براً من تبليسي مول.",
         liCorridorTitle: "ممر النقل S3",
         liCorridorDesc: "مرتبطة بممر الطريق العسكري الجورجي (S3) باتجاه غودوري وكازبيغي ومعبر لارس العلوي الحدودي.",
         liAirportTitle: "مطار ناتاختاري (UGSA)",
-        liAirportDesc: "يقع مطار ناتاختاري (UGSA) بالقرب من الموقع كميزة إقليمية (العقار ليس داخل المطار ولا يتصل بمبنى الركاب).",
+        liAirportDesc: "يقع مطار ناتاختاري (UGSA) بالقرب من الموقع كميزة إقليمية.",
         liSpecsTitle: "الواجهة والأرض والمرافق",
         liSpecsDesc: "واجهة مباشرة 24 م على أرض غير زراعية 820 م²؛ كهرباء ثلاثية الطور ومياه وغاز طبيعي موصلة مع عدادات مركبة.",
-        locNote: "تقدير المسافة (نحو 17 كم) إلى تبليسي مول هو مسافة طريق تخضع للتحقق من المسار الدقيق على الخريطة.",
         retailEyebrow: "أ. المساحات التجارية للتجزئة",
         retailTitle: "وحدات تجارية وخدمية على الطريق",
         retailSub: "المساحات المعروضة مطابقة للمخطط الفعلي للموقع.",
@@ -1161,7 +1124,6 @@
         p5Tag: "فندق • قيد التطوير",
         p5Title: "إدارة الفندق والشركاء الاستراتيجيون",
         p5Desc: "شراكة إدارية واستثمار لتجديد وتشغيل الفندق المكون من 6 غرف.",
-        partDisclaimer: "فصل الحالات: المحل 18 م² ووحدة Drive 20 م² وفق المخطط الحالي؛ متجر الحيوانات 22 م² غير معلن كشاغر؛ مقهى Two Roots والفندق 6 غرف قيد التجديد/التطوير. لا تُنشر أسعار إيجار أو مبالغ استثمار أو أرباح متوقعة أو عوائد مضمونة.",
         infoEyebrow: "معلومات العقار",
         infoTitle: "المواصفات الفنية والموقع",
         infoSub: "ناتاختاري، بلدية متسخيتا، جورجيا — مقابل محطة وقود لوك أويل.",
@@ -1209,14 +1171,13 @@
         btnMaps: "Google Maps",
         locEyebrow: "Преимущества локации",
         locTitle: "Почему Натахтари — стратегическое положение",
-        locSub: "Натахтари (Мцхетский муниципалитет, Грузия) расположено на прямом фасаде центральной трассы напротив АЗС Лукойл — около 17 км по автодороге от Tbilisi Mall (не от центра Тбилиси).",
+        locSub: "Натахтари (Мцхетский муниципалитет, Грузия) расположено на прямом фасаде центральной трассы напротив АЗС Лукойл — около 17 км по автодороге от Tbilisi Mall.",
         liCorridorTitle: "Транспортный коридор S3",
         liCorridorDesc: "Связь с коридором Военно-Грузинской дороги (S3) в направлении Гудаури, Казбеги и пограничного перехода Верхний Ларс.",
         liAirportTitle: "Аэродром Натахтари (UGSA)",
-        liAirportDesc: "Аэродром Натахтари (UGSA) находится поблизости как региональное преимущество (объект не входит в аэропорт и не соединён с терминалом).",
+        liAirportDesc: "Аэродром Натахтари (UGSA) находится поблизости как региональное преимущество.",
         liSpecsTitle: "Фасад, земля и коммуникации",
         liSpecsDesc: "Прямой фасад 24 м на участке 820 м² несельскохозяйственного назначения; трёхфазное электричество, вода и газ подведены, счётчики установлены.",
-        locNote: "Оценка ~17 км до Tbilisi Mall является дорожным расстоянием и требует сверки точного маршрута по карте.",
         retailEyebrow: "A. Коммерческие торговые площади",
         retailTitle: "Придорожные торговые и сервисные блоки",
         retailSub: "Площади представлены в соответствии с фактическим планом участка.",
@@ -1257,7 +1218,6 @@
         p5Tag: "Отель • Развитие",
         p5Title: "Управление отелем и стратегические партнёры",
         p5Desc: "Управленческое партнёрство и инвестиции в обновлении и запуске отеля на 6 номеров.",
-        partDisclaimer: "Разделение статусов: магазин 18 м² и Drive 20 м² — по текущему плану; зоомагазин 22 м² не заявлен как свободный; Two Roots Café и отель на 6 номеров — в процессе обновления/развития. Ставки аренды, суммы инвестиций, прогнозы прибыли и гарантированная доходность не публикуются.",
         infoEyebrow: "Информация об объекте",
         infoTitle: "Технические характеристики и локация",
         infoSub: "Натахтари, муниципалитет Мцхета, Грузия — напротив АЗС Лукойл.",
