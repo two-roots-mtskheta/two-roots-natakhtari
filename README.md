@@ -1,49 +1,30 @@
-# Two Roots — მცხეთა, ნატახტარი (განახლების პროცესში)
+# Two Roots — მცხეთა, ნატახტარი
 
-**Two Roots**-ის ნატახტარის ობიექტის საინფორმაციო ვებგვერდი (GitHub Pages).
+კომერციული და სტუმარმასპინძლობის პროექტის ვებგვერდი GitHub Pages-ზე (ქარ / ENG / العربية / РУС).
 
-## 📍 მდებარეობა და მიმდინარე სტატუსი
-- **მისამართი:** მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ
-- **სტატუსი:** მიმდინარეობს ობიექტის განახლება და რეკონსტრუქცია
-- **ნატახტარის საერთაშორისო გვერდი (Natakhtari International Page):** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
+- **Live URL:** https://two-roots-mtskheta.github.io/two-roots-natakhtari/
+- **მდებარეობა:** მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ
+- **სტატუსი:** განახლებისა და განვითარების პროცესში
 
-## 🏢 რა იქმნება განახლებულ ტერიტორიაზე
-1. **კაფე Two Roots** — მცხეთის Two Roots კაფის ფილიალი
-2. **6-ნომრიანი სასტუმრო** — შიდა ეზოში განთავსებული მყუდრო სასტუმრო
-3. **ცხოველების მაღაზია** — საკვები, აქსესუარები და მოვლის საშუალებები
-4. **გასაქირავებელი მაღაზია** — კომერციული ფართი იჯარით
+## ტერიტორიის განლაგება
+- **მარცხენა მხარე:** Drive (20 მ²)
+- **Drive-ის უკან და გვერდით:** Two Roots Café (გაზონამდე არსებულ სივრცეში)
+- **შუა ნაწილი:** მთავარი შესასვლელი და შიდა ეზოსკენ მიმავალი გზა
+- **მარჯვენა მხარე:** კომერციული მაღაზია (16 მ², გასაქირავებელი) და მის გვერდით ცხოველების მაღაზია (22 მ²)
+- **შიდა ეზო:** 3 არსებული საცხოვრებელი კოტეჯი (სულ 6 სასტუმრო ნომერი)
 
-## 🤝 თანამშრომლობა და კონტაქტი
-ობიექტი ღიაა ბრენდებთან თანამშრომლობისთვის, ოპერაციული პარტნიორობისთვის, ინვესტორებისა და კომერციული ფართის იჯარით დაინტერესებული პირებისთვის.
+## ტექნიკური მონაცემები
+- **მიწის ფართობი:** 820 მ²
+- **გზის ფასადი:** 24 მეტრი
+- **სტატუსი:** არასასოფლო-სამეურნეო მიწა
+- **კომუნიკაციები:** სამფაზიანი ელექტროენერგია, წყალი, ბუნებრივი აირი (მიყვანილია, მრიცხველები დამონტაჟებულია)
 
-- **WhatsApp:** [+995 599 426 782](https://wa.me/995599426782)
+## ძირითადი ფაილები
+- `index.html` — 4-ენოვანი (`ქარ` / `ENG` / `العربية` RTL / `РУС`) სტატიკური ვებგვერდი, განლაგების სქემით, ტექნიკური მონაცემებით, კომერციული შეთავაზებებითა და WhatsApp/Email კონტაქტით
+- `file_00000000a03091f6a3633b61bf132d4f.png` — მთავარი Hero რენდერი (fallback: `hero-render.jpg`, `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg`)
+
+## კონტაქტი
+- **WhatsApp:** +995 599 426 782
 - **ელ-ფოსტა:** tworoots.mtskheta@gmail.com
-- **მცხეთის მთავარი ობიექტი:** [two-roots-mtskheta.github.io](https://two-roots-mtskheta.github.io/)
-- **Natakhtari International Page:** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
-
-## 📁 რეპოზიტორიუმის სტრუქტურა
-- `index.html` — მთავარი ორენოვანი (ქართული / ინგლისური) გვერდი WhatsApp-ისა და ელ-ფოსტის საკონტაქტო ღილაკებით
-- `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg` — მთავარი ბანერის ფოტო
-
----
-
-# Two Roots — Mtskheta, Natakhtari (Under Renovation)
-
-Official landing page for the **Two Roots** location in Natakhtari, Mtskheta.
-
-## 📍 Location & Status
-- **Location:** Mtskheta, Natakhtari — Opposite the Lukoil Gas Station
-- **Status:** Currently under renovation and reconstruction
-- **Natakhtari International Page:** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
-
-## 🏢 Spaces Taking Shape on Site
-- **Cafe Two Roots** — Branch of Two Roots Mtskheta
-- **6-Room Courtyard Hotel**
-- **Pet Shop**
-- **Commercial Shop For Rent**
-
-## 📞 Contact & Inquiries
-- **WhatsApp:** [+995 599 426 782](https://wa.me/995599426782)
-- **Email:** tworoots.mtskheta@gmail.com
-- **Mtskheta Location:** [two-roots-mtskheta.github.io](https://two-roots-mtskheta.github.io/)
-- **Natakhtari International Page:** [two-roots-mtskheta.github.io/two-roots-natakhtari-intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
+- **Two Roots მცხეთა:** https://two-roots-mtskheta.github.io/
+- **Natakhtari International Page:** https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/
