@@ -9,20 +9,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #ece8e0;
-      --surface: #fbf9f5;
-      --surface-warm: #e2dbd0;
-      --ink: #171d19;
-      --muted: #5c635c;
-      --forest: #193226;
-      --forest-light: #274838;
-      --wood: #9a6b3e;
-      --wood-soft: rgba(154, 107, 62, 0.12);
-      --stone: #cfc7b8;
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-warm: #e8ecf7;
+      --ink: #111827;
+      --muted: #4b5563;
+      --forest: #0f2942;
+      --forest-light: #193d61;
+      --wood: #e05a47;
+      --wood-soft: rgba(224, 90, 71, 0.14);
+      --stone: #cfd7e6;
       --whatsapp: #1d7a46;
-      --border: rgba(23, 29, 25, 0.1);
+      --border: rgba(15, 41, 66, 0.12);
       --radius: 18px;
-      --shadow: 0 18px 44px rgba(18, 26, 21, 0.06);
+      --shadow: 0 18px 44px rgba(15, 41, 66, 0.08);
     }
 
     * {
@@ -38,9 +38,9 @@
     body {
       font-family: 'Noto Sans Georgian', 'Plus Jakarta Sans', 'Noto Sans Arabic', sans-serif;
       background:
-        radial-gradient(circle at 12% 0%, rgba(154, 107, 62, 0.08), transparent 42%),
-        radial-gradient(circle at 90% 18%, rgba(25, 50, 38, 0.07), transparent 45%),
-        linear-gradient(180deg, #f1ede6 0%, var(--bg) 52%, #e6e1d7 100%);
+        radial-gradient(circle at 10% 0%, rgba(224, 90, 71, 0.11), transparent 44%),
+        radial-gradient(circle at 92% 14%, rgba(15, 41, 66, 0.11), transparent 46%),
+        linear-gradient(180deg, #f8f9fc 0%, var(--bg) 55%, #e9eef7 100%);
       background-attachment: fixed;
       color: var(--ink);
       line-height: 1.65;
@@ -61,7 +61,7 @@
       top: 0;
       z-index: 50;
       backdrop-filter: blur(14px);
-      background: rgba(241, 237, 230, 0.84);
+      background: rgba(248, 249, 252, 0.86);
       border-bottom: 1px solid var(--border);
     }
 
@@ -125,7 +125,7 @@
 
     nav a:hover {
       opacity: 1;
-      color: var(--forest);
+      color: var(--wood);
     }
 
     .lang-switch {
@@ -193,18 +193,18 @@
       position: absolute;
       inset-inline-start: 20px;
       bottom: 20px;
-      background: rgba(23, 29, 25, 0.86);
-      color: #f6f3ec;
+      background: rgba(15, 41, 66, 0.9);
+      color: #ffffff;
       padding: 8px 15px;
       border-radius: 999px;
       font-size: 0.82rem;
       backdrop-filter: blur(6px);
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.18);
     }
 
     .img-fallback-note {
       display: none;
-      color: #f4f1ea;
+      color: #f4f6fb;
       text-align: center;
       padding: 32px 24px;
       max-width: 600px;
@@ -298,10 +298,10 @@
     }
 
     .btn-map {
-      background: #fbf9f5;
+      background: #ffffff;
       color: var(--forest);
-      border-color: rgba(25, 50, 38, 0.24);
-      box-shadow: 0 4px 14px rgba(25, 50, 38, 0.07);
+      border-color: rgba(15, 41, 66, 0.24);
+      box-shadow: 0 4px 14px rgba(15, 41, 66, 0.08);
     }
 
     .btn-map:hover {
@@ -386,14 +386,14 @@
     }
 
     .layout-zone {
-      background: #f4f1ea;
+      background: var(--bg);
       border: 1px solid var(--stone);
       border-radius: 14px;
       padding: 16px;
     }
 
     .layout-zone.center {
-      background: linear-gradient(180deg, #e5dfd3 0%, #dae2da 100%);
+      background: linear-gradient(180deg, #e7ecf6 0%, #dce8f2 100%);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -417,7 +417,7 @@
     .layout-courtyard {
       margin-top: 16px;
       background: var(--forest);
-      color: #f4f1ea;
+      color: #f4f6fb;
       border-radius: 14px;
       padding: 18px 20px;
       display: flex;
@@ -448,7 +448,7 @@
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 20px;
-      box-shadow: 0 6px 20px rgba(18, 26, 21, 0.03);
+      box-shadow: 0 6px 20px rgba(15, 41, 66, 0.04);
     }
 
     .spec-label {
@@ -482,7 +482,7 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 22px;
-      box-shadow: 0 8px 24px rgba(18, 26, 21, 0.04);
+      box-shadow: 0 8px 24px rgba(15, 41, 66, 0.05);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -517,8 +517,8 @@
 
     /* Hotel Feature Banner */
     .hotel-banner {
-      background: linear-gradient(135deg, var(--forest) 0%, #12251c 100%);
-      color: #f4f1ea;
+      background: linear-gradient(135deg, var(--forest) 0%, #091929 100%);
+      color: #f4f6fb;
       border-radius: 22px;
       padding: 32px;
       display: grid;
@@ -529,17 +529,17 @@
     }
 
     .hotel-banner .eyebrow {
-      color: #dfbe9a;
+      color: #ff9c8a;
     }
 
     .hotel-banner h2 {
-      color: #fff;
+      color: #ffffff;
       font-size: clamp(1.45rem, 2.5vw, 2rem);
       margin-bottom: 10px;
     }
 
     .hotel-banner p {
-      color: rgba(244, 241, 234, 0.88);
+      color: rgba(244, 246, 251, 0.88);
       font-size: 0.96rem;
     }
 
@@ -550,8 +550,8 @@
     }
 
     .hotel-stat {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: 14px;
       padding: 16px;
       text-align: center;
@@ -560,12 +560,12 @@
     .hotel-stat strong {
       display: block;
       font-size: 1.5rem;
-      color: #fff;
+      color: #ffffff;
     }
 
     .hotel-stat span {
       font-size: 0.82rem;
-      color: rgba(244, 241, 234, 0.82);
+      color: rgba(244, 246, 251, 0.84);
     }
 
     /* Split Info & Form */
@@ -580,7 +580,11 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 26px;
-      box-shadow: 0 8px 24px rgba(18, 26, 21, 0.04);
+      box-shadow: 0 8px 24px rgba(15, 41, 66, 0.05);
+    }
+
+    .panel h2 {
+      color: var(--forest);
     }
 
     .info-list {
@@ -616,6 +620,7 @@
     .info-value {
       font-weight: 600;
       font-size: 0.96rem;
+      color: var(--ink);
     }
 
     .inline-wa-link {
@@ -652,7 +657,7 @@
       font-family: inherit;
       font-size: 0.94rem;
       color: var(--ink);
-      background: #f4f1ea;
+      background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 11px 14px;
@@ -674,7 +679,7 @@
       margin-top: 28px;
       padding: 28px 0 40px;
       border-top: 1px solid var(--border);
-      background: rgba(226, 219, 208, 0.45);
+      background: rgba(232, 236, 247, 0.55);
       color: var(--muted);
       font-size: 0.9rem;
     }
@@ -727,7 +732,7 @@
     <div class="container nav-wrap">
       <a href="#" class="brand">
         <svg class="brand-logo" viewBox="0 0 64 64" role="img" aria-label="Two Roots logo">
-          <circle cx="32" cy="32" r="32" fill="#193226" />
+          <circle cx="32" cy="32" r="32" fill="#0f2942" />
           <path
             d="M32 48V24M32 33c-6 0-11-4-13-10M32 31c6-1 11-5 13-11M32 39c-4 3-7 6-9 10M32 39c4 3 7 6 9 10"
             fill="none"
