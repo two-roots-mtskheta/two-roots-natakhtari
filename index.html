@@ -82,8 +82,8 @@
       width: 38px;
       height: 38px;
       border-radius: 50%;
-      object-fit: cover;
       flex-shrink: 0;
+      display: block;
     }
 
     .brand-text {
@@ -701,7 +701,17 @@
   <header>
     <div class="container nav-wrap">
       <a href="#" class="brand">
-        <img src="logo.png" alt="Two Roots logo" class="brand-logo" />
+        <svg class="brand-logo" viewBox="0 0 64 64" role="img" aria-label="Two Roots logo">
+          <circle cx="32" cy="32" r="32" fill="#1f3d2b" />
+          <path
+            d="M32 48V24M32 33c-6 0-11-4-13-10M32 31c6-1 11-5 13-11M32 39c-4 3-7 6-9 10M32 39c4 3 7 6 9 10"
+            fill="none"
+            stroke="#f4f1ea"
+            stroke-width="2.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
         <span class="brand-text">
           <span class="brand-title">Two Roots</span>
           <span class="brand-sub" data-i18n="brandSub">მცხეთა, ნატახტარი • ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ</span>
