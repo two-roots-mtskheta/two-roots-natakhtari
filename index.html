@@ -401,7 +401,7 @@
 
     .location-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 16px;
     }
 
@@ -830,10 +830,10 @@
     }
 
     @media (max-width: 980px) {
-      .grid-4, .corridor-strip {
+      .grid-4, .corridor-strip, .location-grid {
         grid-template-columns: repeat(2, 1fr);
       }
-      .specs-grid, .location-grid, .grid-5 {
+      .specs-grid, .grid-5 {
         grid-template-columns: repeat(2, 1fr);
       }
       .hero-content, .split, .hotel-banner, .layout-grid {
@@ -959,7 +959,7 @@
           <span class="eyebrow" data-i18n="locEyebrow">სტრატეგიული ლოკაცია</span>
           <h2 data-i18n="locTitle">რატომ ნატახტარი — სტრატეგიული მდებარეობა</h2>
           <p data-i18n="locSub">
-            ნატახტარი (მცხეთის მუნიციპალიტეტი, საქართველო) აერთიანებს დედაქალაქთან სიახლოვეს, მაგისტრალურ ტრანზიტსა და მზად კომერციულ ინფრასტრუქტურას.
+            ნატახტარი (მცხეთის მუნიციპალიტეტი, საქართველო) მდებარეობს თბილისიდან დაახლოებით 23 კმ-ში, საქართველოს სამხედრო გზის (S3) დერეფანში, 24-მეტრიანი ფასადითა და 820 მ² არასასოფლო-სამეურნეო მიწით.
           </p>
         </div>
 
@@ -997,14 +997,18 @@
               <p data-i18n="li2Desc">მცხეთის მუნიციპალიტეტის სტრატეგიული კვანძი საქართველოს სამხედრო გზის (S3) დერეფანში, რომელიც აკავშირებს თბილისს, გუდაურს, ყაზბეგსა და ზემო ლარსს.</p>
             </div>
             <div class="location-item">
-              <h3 data-i18n="li3Title">კომუნალური მზადყოფნა და UGSA</h3>
-              <p data-i18n="li3Desc">სამფაზიანი ელექტროენერგია, წყალი და ბუნებრივი აირი მიყვანილია მრიცხველებით. სიახლოვეს მდებარეობს ნატახტრის აეროდრომი (UGSA) შიდა ფრენებისთვის (განრიგისა და ამინდის მიხედვით).</p>
+              <h3 data-i18n="li3Title">კომუნალური მზადყოფნა</h3>
+              <p data-i18n="li3Desc">სამფაზიანი ელექტროენერგია, წყალი და ბუნებრივი აირი მიყვანილია, მრიცხველები დამონტაჟებულია.</p>
+            </div>
+            <div class="location-item">
+              <h3 data-i18n="li4Title">ნატახტრის აეროდრომი</h3>
+              <p data-i18n="li4Desc">ნატახტრის აეროდრომი (UGSA) მდებარეობს სიახლოვეს.</p>
             </div>
           </div>
 
           <div class="corridor-footer">
             <p class="corridor-note" data-i18n="locDisclaimer">
-              მონაცემები წარმოდგენილია როგორც კომერციული უპირატესობები და არა გარანტირებული ტრაფიკის ან ფრენების დაპირება.
+              მონაცემები წარმოდგენილია როგორც კომერციული უპირატესობები.
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 10px;">
               <a href="https://maps.app.goo.gl/h1LpizN8DAha2D2w9" target="_blank" rel="noopener noreferrer" class="btn btn-map btn-sm" data-i18n="btnOpenMaps">გახსნა Google Maps-ში</a>
@@ -1440,7 +1444,7 @@
         ctaIntl: "International Page",
         locEyebrow: "სტრატეგიული ლოკაცია",
         locTitle: "რატომ ნატახტარი — სტრატეგიული მდებარეობა",
-        locSub: "ნატახტარი (მცხეთის მუნიციპალიტეტი, საქართველო) აერთიანებს დედაქალაქთან სიახლოვეს, მაგისტრალურ ტრანზიტსა და მზად კომერციულ ინფრასტრუქტურას.",
+        locSub: "ნატახტარი (მცხეთის მუნიციპალიტეტი, საქართველო) მდებარეობს თბილისიდან დაახლოებით 23 კმ-ში, საქართველოს სამხედრო გზის (S3) დერეფანში, 24-მეტრიანი ფასადითა და 820 მ² არასასოფლო-სამეურნეო მიწით.",
         cnTbilisiTitle: "ცენტრალური თბილისი",
         cnTbilisiDesc: "დაახლოებით 23 კმ საგზაო მანძილი",
         cnNatTitle: "ნატახტარი • Two Roots",
@@ -1453,9 +1457,11 @@
         li1Desc: "პირდაპირი გამოსვლა ცენტრალურ მაგისტრალზე, 24-მეტრიანი ფასადი და 820 მ² არასასოფლო-სამეურნეო მიწის ნაკვეთი ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ.",
         li2Title: "სატრანზიტო და ტურისტული ნაკადი",
         li2Desc: "მცხეთის მუნიციპალიტეტის სტრატეგიული კვანძი საქართველოს სამხედრო გზის (S3) დერეფანში, რომელიც აკავშირებს თბილისს, გუდაურს, ყაზბეგსა და ზემო ლარსს.",
-        li3Title: "კომუნალური მზადყოფნა და UGSA",
-        li3Desc: "სამფაზიანი ელექტროენერგია, წყალი და ბუნებრივი აირი მიყვანილია მრიცხველებით. სიახლოვეს მდებარეობს ნატახტრის აეროდრომი (UGSA) შიდა ფრენებისთვის (განრიგისა და ამინდის მიხედვით).",
-        locDisclaimer: "მონაცემები წარმოდგენილია როგორც კომერციული უპირატესობები და არა გარანტირებული ტრაფიკის ან ფრენების დაპირება.",
+        li3Title: "კომუნალური მზადყოფნა",
+        li3Desc: "სამფაზიანი ელექტროენერგია, წყალი და ბუნებრივი აირი მიყვანილია, მრიცხველები დამონტაჟებულია.",
+        li4Title: "ნატახტრის აეროდრომი",
+        li4Desc: "ნატახტრის აეროდრომი (UGSA) მდებარეობს სიახლოვეს.",
+        locDisclaimer: "მონაცემები წარმოდგენილია როგორც კომერციული უპირატესობები.",
         locCtaPartners: "პარტნიორობის შესაძლებლობები",
         layoutTitle: "ტერიტორიის რეალური განლაგება",
         layoutSub: "ყველა ზონა და შენობა განთავსებულია არსებული არქიტექტურული გეგმის მიხედვით —",
@@ -1593,7 +1599,7 @@
         ctaIntl: "International Page",
         locEyebrow: "Strategic Location",
         locTitle: "Why Natakhtari — Strategic Location",
-        locSub: "Natakhtari (Mtskheta Municipality, Georgia) combines capital-city proximity, highway transit, and connected commercial infrastructure.",
+        locSub: "Natakhtari (Mtskheta Municipality, Georgia) is approximately 23 km by road from central Tbilisi, along the Georgian Military Highway (S3) corridor, with 24 m road frontage and 820 m² non-agricultural land.",
         cnTbilisiTitle: "Central Tbilisi",
         cnTbilisiDesc: "Approximately 23 km by road",
         cnNatTitle: "Natakhtari • Two Roots",
@@ -1606,9 +1612,11 @@
         li1Desc: "Direct frontage on the central highway, 24 metres of road frontage, and 820 m² non-agricultural land opposite the Lukoil petrol station.",
         li2Title: "Transit & Tourism Corridor",
         li2Desc: "Positioned in Mtskheta Municipality along the wider Georgian Military Highway (S3) transport corridor connecting Tbilisi, Gudauri, Kazbegi, and Upper Lars.",
-        li3Title: "Utilities & UGSA Airfield",
-        li3Desc: "Three-phase electricity, water, and natural gas connected with meters installed. Natakhtari Aerodrome (UGSA) is nearby for domestic flights, subject to schedules and weather conditions.",
-        locDisclaimer: "Presented as commercial location advantages, not guaranteed traffic or flight promises.",
+        li3Title: "Utilities Readiness",
+        li3Desc: "Three-phase electricity, water, and natural gas connected, with meters installed.",
+        li4Title: "Natakhtari Aerodrome",
+        li4Desc: "Natakhtari Aerodrome (UGSA) is located nearby.",
+        locDisclaimer: "Presented as commercial location advantages.",
         locCtaPartners: "Partnership Opportunities",
         layoutTitle: "Actual Site Layout",
         layoutSub: "All zones and buildings reflect the existing architectural plan —",
@@ -1746,7 +1754,7 @@
         ctaIntl: "الصفحة الدولية",
         locEyebrow: "موقع استراتيجي",
         locTitle: "لماذا ناتاختاري — الموقع الاستراتيجي",
-        locSub: "تجمع ناتاختاري (بلدية متسخيتا، جورجيا) بين القرب من العاصمة وحركة العبور على الطريق السريع والبنية التحتية المتصلة.",
+        locSub: "تقع ناتاختاري (بلدية متسخيتا، جورجيا) على بُعد حوالي 23 كم براً من وسط تبليسي ضمن ممر الطريق العسكري الجورجي (S3)، بواجهة 24 م وأرض غير زراعية 820 م².",
         cnTbilisiTitle: "وسط تبليسي",
         cnTbilisiDesc: "حوالي 23 كم براً",
         cnNatTitle: "ناتاختاري • Two Roots",
@@ -1759,9 +1767,11 @@
         li1Desc: "واجهة مباشرة على الطريق الرئيسي بطول 24 متراً وأرض غير زراعية بمساحة 820 م² مقابل محطة وقود لوك أويل.",
         li2Title: "ممر العبور والسياحة",
         li2Desc: "موقع ضمن بلدية متسخيتا على امتداد ممر الطريق العسكري الجورجي (S3) الرابط بين تبليسي وغودوري وكازبيغي ولارس العلوي.",
-        li3Title: "المرافق ومطار UGSA",
-        li3Desc: "كهرباء ثلاثية الطور ومياه وغاز طبيعي مع عدادات مركبة. يقع مطار ناتاختاري (UGSA) قريباً للرحلات الداخلية وفق الجداول والطقس.",
-        locDisclaimer: "تُعرض هذه المعطيات كمزايا تجارية للموقع وليست وعوداً مضمونة لحركة المرور أو الرحلات.",
+        li3Title: "جاهزية المرافق",
+        li3Desc: "كهرباء ثلاثية الطور ومياه وغاز طبيعي موصلة مع عدادات مركبة.",
+        li4Title: "مطار ناتاختاري",
+        li4Desc: "يقع مطار ناتاختاري (UGSA) بالقرب من الموقع.",
+        locDisclaimer: "تُعرض هذه المعطيات كمزايا تجارية للموقع.",
         locCtaPartners: "فرص الشراكة",
         layoutTitle: "التخطيط الفعلي للموقع",
         layoutSub: "جميع المناطق والمباني مطابقة للمخطط المعماري القائم —",
@@ -1868,7 +1878,7 @@
         optInvest: "استثمار (المقهى والفندق)",
         btnWhatsapp: "إرسال عبر واتساب",
         btnSend: "إرسال بريد إلكتروني",
-        footerCopy: "© Two Roots • متسخيتا، نატახტარი — مقابل محطة وقود لوك أويل",
+        footerCopy: "© Two Roots • متسخيتا، ناتاختاري — مقابل محطة وقود لوك أويل",
         footerIntl: "الصفحة الدولية",
         namePh: "اسمك",
         emailPh: "بريدك الإلكتروني (اختياري لواتساب)",
@@ -1899,7 +1909,7 @@
         ctaIntl: "International Page",
         locEyebrow: "Стратегическая локация",
         locTitle: "Почему Натахтари — стратегическое положение",
-        locSub: "Натахтари (Мцхетский муниципалитет, Грузия) сочетает близость к столице, магистральный транзит и подключённые коммуникации.",
+        locSub: "Натахтари (Мцхетский муниципалитет, Грузия) находится примерно в 23 км по автодороге от центра Тбилиси, в коридоре Военно-Грузинской дороги (S3), с фасадом 24 м и участком 820 м² несельскохозяйственного назначения.",
         cnTbilisiTitle: "Центр Тбилиси",
         cnTbilisiDesc: "Около 23 км по автодороге",
         cnNatTitle: "Натахтари • Two Roots",
@@ -1912,9 +1922,11 @@
         li1Desc: "Прямой выход на центральную магистраль, фасад 24 м и участок 820 м² несельскохозяйственного назначения напротив АЗС Лукойл.",
         li2Title: "Транзитный и туристический поток",
         li2Desc: "Ключевой узел Мцхетского муниципалитета в коридоре Военно-Грузинской дороги (S3), соединяющем Тбилиси, Гудаури, Казбеги и Верхний Ларс.",
-        li3Title: "Коммуникации и аэродром UGSA",
-        li3Desc: "Трёхфазное электроснабжение, вода и газ со счётчиками. Рядом расположен аэродром Натахтари (UGSA) для внутренних рейсов по расписанию и погоде.",
-        locDisclaimer: "Факты представлены как коммерческие преимущества локации, а не как гарантированный трафик или расписание рейсов.",
+        li3Title: "Коммуникационная готовность",
+        li3Desc: "Трёхфазное электроснабжение, вода и газ подведены, счётчики установлены.",
+        li4Title: "Аэродром Натахтари",
+        li4Desc: "Аэродром Натахтари (UGSA) расположен поблизости.",
+        locDisclaimer: "Факты представлены как коммерческие преимущества локации.",
         locCtaPartners: "Форматы партнёрства",
         layoutTitle: "Реальный план территории",
         layoutSub: "Все зоны и строения расположены согласно существующему архитектурному плану —",
