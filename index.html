@@ -9,20 +9,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f4f1ea;
-      --surface: #ffffff;
-      --surface-warm: #ebe5d8;
-      --ink: #1a211c;
-      --muted: #586059;
-      --forest: #1f3d2b;
-      --forest-light: #2d543c;
-      --wood: #8b5a34;
-      --wood-soft: rgba(139, 90, 52, 0.12);
-      --stone: #d8d1c2;
+      --bg: #ece8e0;
+      --surface: #fbf9f5;
+      --surface-warm: #e2dbd0;
+      --ink: #171d19;
+      --muted: #5c635c;
+      --forest: #193226;
+      --forest-light: #274838;
+      --wood: #9a6b3e;
+      --wood-soft: rgba(154, 107, 62, 0.12);
+      --stone: #cfc7b8;
       --whatsapp: #1d7a46;
-      --border: rgba(26, 33, 28, 0.11);
+      --border: rgba(23, 29, 25, 0.1);
       --radius: 18px;
-      --shadow: 0 14px 38px rgba(24, 32, 26, 0.07);
+      --shadow: 0 18px 44px rgba(18, 26, 21, 0.06);
     }
 
     * {
@@ -37,7 +37,11 @@
 
     body {
       font-family: 'Noto Sans Georgian', 'Plus Jakarta Sans', 'Noto Sans Arabic', sans-serif;
-      background: var(--bg);
+      background:
+        radial-gradient(circle at 12% 0%, rgba(154, 107, 62, 0.08), transparent 42%),
+        radial-gradient(circle at 90% 18%, rgba(25, 50, 38, 0.07), transparent 45%),
+        linear-gradient(180deg, #f1ede6 0%, var(--bg) 52%, #e6e1d7 100%);
+      background-attachment: fixed;
       color: var(--ink);
       line-height: 1.65;
     }
@@ -56,8 +60,8 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      backdrop-filter: blur(12px);
-      background: rgba(244, 241, 234, 0.9);
+      backdrop-filter: blur(14px);
+      background: rgba(241, 237, 230, 0.84);
       border-bottom: 1px solid var(--border);
     }
 
@@ -189,8 +193,8 @@
       position: absolute;
       inset-inline-start: 20px;
       bottom: 20px;
-      background: rgba(26, 33, 28, 0.88);
-      color: #fff;
+      background: rgba(23, 29, 25, 0.86);
+      color: #f6f3ec;
       padding: 8px 15px;
       border-radius: 999px;
       font-size: 0.82rem;
@@ -294,10 +298,10 @@
     }
 
     .btn-map {
-      background: #fff;
+      background: #fbf9f5;
       color: var(--forest);
-      border-color: rgba(31, 61, 43, 0.28);
-      box-shadow: 0 4px 14px rgba(31, 61, 43, 0.08);
+      border-color: rgba(25, 50, 38, 0.24);
+      box-shadow: 0 4px 14px rgba(25, 50, 38, 0.07);
     }
 
     .btn-map:hover {
@@ -382,14 +386,14 @@
     }
 
     .layout-zone {
-      background: var(--bg);
+      background: #f4f1ea;
       border: 1px solid var(--stone);
       border-radius: 14px;
       padding: 16px;
     }
 
     .layout-zone.center {
-      background: linear-gradient(180deg, #eae4d7 0%, #dfe6dc 100%);
+      background: linear-gradient(180deg, #e5dfd3 0%, #dae2da 100%);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -444,6 +448,7 @@
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 20px;
+      box-shadow: 0 6px 20px rgba(18, 26, 21, 0.03);
     }
 
     .spec-label {
@@ -477,7 +482,7 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 22px;
-      box-shadow: 0 6px 20px rgba(24, 26, 20, 0.04);
+      box-shadow: 0 8px 24px rgba(18, 26, 21, 0.04);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -512,7 +517,7 @@
 
     /* Hotel Feature Banner */
     .hotel-banner {
-      background: var(--forest);
+      background: linear-gradient(135deg, var(--forest) 0%, #12251c 100%);
       color: #f4f1ea;
       border-radius: 22px;
       padding: 32px;
@@ -524,7 +529,7 @@
     }
 
     .hotel-banner .eyebrow {
-      color: #d9b89c;
+      color: #dfbe9a;
     }
 
     .hotel-banner h2 {
@@ -575,6 +580,7 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 26px;
+      box-shadow: 0 8px 24px rgba(18, 26, 21, 0.04);
     }
 
     .info-list {
@@ -646,7 +652,7 @@
       font-family: inherit;
       font-size: 0.94rem;
       color: var(--ink);
-      background: var(--bg);
+      background: #f4f1ea;
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 11px 14px;
@@ -668,6 +674,7 @@
       margin-top: 28px;
       padding: 28px 0 40px;
       border-top: 1px solid var(--border);
+      background: rgba(226, 219, 208, 0.45);
       color: var(--muted);
       font-size: 0.9rem;
     }
@@ -720,7 +727,7 @@
     <div class="container nav-wrap">
       <a href="#" class="brand">
         <svg class="brand-logo" viewBox="0 0 64 64" role="img" aria-label="Two Roots logo">
-          <circle cx="32" cy="32" r="32" fill="#1f3d2b" />
+          <circle cx="32" cy="32" r="32" fill="#193226" />
           <path
             d="M32 48V24M32 33c-6 0-11-4-13-10M32 31c6-1 11-5 13-11M32 39c-4 3-7 6-9 10M32 39c4 3 7 6 9 10"
             fill="none"
