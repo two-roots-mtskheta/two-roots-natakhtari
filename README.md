@@ -1,32 +1,47 @@
-# Two Roots — მცხეთა, ნატახტარი
+# Two Roots Natakhtari
 
-კომერციული და სტუმარმასპინძლობის პროექტის ვებგვერდი GitHub Pages-ზე (ქარ / ENG / العربية / РУС).
+Official repository and GitHub Pages deployment for **Two Roots Natakhtari** (Mtskheta Municipality, Georgia — opposite the Lukoil petrol station).
 
-- **Live URL:** https://two-roots-mtskheta.github.io/two-roots-natakhtari/
-- **მდებარეობა:** მცხეთა, ნატახტარი — ლუკოილის ბენზინგასამართი სადგურის მოპირდაპირედ
-- **სტატუსი:** განახლებისა და განვითარების პროცესში
+- **Live Homepage:** https://two-roots-mtskheta.github.io/two-roots-natakhtari/
+- **Commercial Opportunities Page:** https://two-roots-mtskheta.github.io/two-roots-natakhtari/commercial.html
 
-## ტერიტორიის განლაგება
-- **მარცხენა მხარე:** Drive (20 მ²)
-- **Drive-ის უკან და გვერდით:** Two Roots Café (`coffee.jpg`)
-- **შუა ნაწილი:** მთავარი შესასვლელი და შიდა ეზოსკენ მიმავალი გზა
-- **მარჯვენა მხარე:** კომერციული მაღაზია (18 მ², გასაქირავებელი) და მის გვერდით ცხოველების მაღაზია (22 მ²)
-- **შიდა ეზო:** 3 არსებული საცხოვრებელი კოტეჯი (სულ 6 სასტუმრო ნომერი)
+## Structure
 
-## ტექნიკური მონაცემები
-- **მიწის ფართობი:** 820 მ²
-- **გზის ფასადი:** 24 მეტრი
-- **სტატუსი:** არასასოფლო-სამეურნეო მიწა
-- **კომუნიკაციები:** სამფაზიანი ელექტროენერგია, წყალი, ბუნებრივი აირი (მიყვანილია, მრიცხველები დამონტაჟებულია)
+- `index.html` — Main property overview, layout diagram, technical specifications, inquiry form, and navigation to the commercial page.
+- `commercial.html` — Dedicated commercial opportunities, leasing, partnership, and investment page.
+- Asset files in the repository root:
+  - `file_00000000a03091f6a3633b61bf132d4f.png`
+  - `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg`
+  - `coffee.jpg`
 
-## ძირითადი ფაილები
-- `index.html` — 4-ენოვანი (`ქარ` / `ENG` / `العربية` RTL / `РУС`) სტატიკური ვებგვერდი, განლაგების სქემით, ტექნიკური მონაცემებით, კომერციული შეთავაზებებითა და WhatsApp/Email კონტაქტით
-- `file_00000000a03091f6a3633b61bf132d4f.png` — მთავარი Hero რენდერი (fallback: `hero-render.jpg`, `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg`)
-- `Gemini_Generated_Image_c2vy5c2vy5c2vy5c.jpeg` — განლაგების სექციის ვიზუალი
-- `coffee.jpg` — Two Roots Café-ის ვიზუალი
+## Multilingual Support
 
-## კონტაქტი
-- **WhatsApp:** +995 599 426 782
-- **ელ-ფოსტა:** tworoots.mtskheta@gmail.com
-- **Two Roots მცხეთა:** https://two-roots-mtskheta.github.io/
-- **Natakhtari International Page:** https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/
+Both `index.html` and `commercial.html` include client-side switching across four languages:
+
+- **Georgian (`ka`)** — `ქარ` (`LTR`)
+- **English (`en`)** — `ENG` (`LTR`)
+- **Arabic (`ar`)** — `العربية` (`RTL`)
+- **Russian (`ru`)** — `РУС` (`LTR`)
+
+## Property & Commercial Summary
+
+- **Location:** Natakhtari, Mtskheta Municipality, Georgia — opposite the Lukoil petrol station
+- **Total land area:** 820 m²
+- **Road frontage:** 24 meters
+- **Land classification:** Non-agricultural
+- **Utilities:** Three-phase electricity, water connected, natural gas connected, utility meters installed
+- **Commercial & hospitality zones:**
+  - **Drive (20 m²):** Roadside drive-through space for quick-service and takeaway concepts
+  - **Commercial Shop (18 m²):** Available for long-term lease
+  - **Pet Shop (22 m²):** Existing commercial unit (not advertised as available for lease unless explicitly confirmed)
+  - **Two Roots Café:** Development/renovation opportunity behind and alongside the Drive unit toward the lawn (not yet operating as an open café)
+  - **Hotel:** Three existing cottages (6 rooms total) in the inner courtyard, currently undergoing renovation/development (not yet operational)
+
+## Direct Contact
+
+- **WhatsApp:** +995 599 426 782 (https://wa.me/995599426782)
+- **Email:** tworoots.mtskheta@gmail.com
+
+## Deployment Notes
+
+Upload `index.html`, `commercial.html`, `README.md`, and all referenced image files to the repository root and keep GitHub Pages enabled on the published branch. No pricing, investment figures, or guaranteed return projections are published in the site copy.
